@@ -2,7 +2,7 @@ Welcome to the KubeVirt Community wiki!
 
 Check out our [KubeVirt Events page](https://github.com/kubevirt/community/wiki/Events) for conferences with open CfPs, and for upcoming conferences or meetups that include KubeVirt sessions.
 
-To learn how to contribute, please read our [contribution guide])https://github.com/kubevirt/kubevirt/blob/main/CONTRIBUTING.md) in the kubevirt/kubevirt repo.
+To learn how to contribute, please read our [contribution guide](https://github.com/kubevirt/kubevirt/blob/main/CONTRIBUTING.md) in the kubevirt/kubevirt repo.
 
 ### Socializing
 
