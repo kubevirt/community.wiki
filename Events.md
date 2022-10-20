@@ -19,6 +19,7 @@ There's also plenty of events of all sizes listed on the following pages:
 | ---------- | -------------- | ------------------------- | -------------------- |
 | [GitOpsCon NA 22](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Detroit, United States<br>  Oct 25 | [Carry Your Legacy Apps Into a GitOps World](https://gitopsconna22.sched.com/event/1AR9N) | In-person |
 | [KubeCon NA 22](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Detroit, United States<br>  Oct 26-28 | * [Contribfest](https://sched.co/182Px)<br> * [From Pre-Population To Disasters: Manage And Protect the State Of VMs](https://sched.co/182NU)<br> * KubeVirt kiosk in CNCF Pavilion | Both |
+| [Highload++ Armenia 22](https://highload.am/2022) | Yerevan, Armenia<br>  Dec 15-16 | [KubeVirt, its networking, and how we brought it to the next level ](https://highload.am/2022/abstracts/9648) | Both |
 
 
 
