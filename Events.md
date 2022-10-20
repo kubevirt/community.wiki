@@ -17,6 +17,8 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [KubeCon](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Detroit, United States<br>  Oct 26-28 | * [Contribfest](https://sched.co/182Px)<br> * [Maintainer talk](https://sched.co/182NU)<br> * KubeVirt kiosk in CNCF Pavilion | Both |
+| [GitOpsCon NA 22](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Detroit, United States<br>  Oct 25 | [Carry Your Legacy Apps Into a GitOps World](https://gitopsconna22.sched.com/event/1AR9N) | In-person |
+| [KubeCon NA 22](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Detroit, United States<br>  Oct 26-28 | * [Contribfest](https://sched.co/182Px)<br> * [From Pre-Population To Disasters: Manage And Protect the State Of VMs](https://sched.co/182NU)<br> * KubeVirt kiosk in CNCF Pavilion | Both |
+
 
 
