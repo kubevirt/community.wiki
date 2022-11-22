@@ -5,6 +5,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
 | [FOSDEM](https://penta.fosdem.org/submission/FOSDEM23)<br> ([KubeVirt info thread](https://groups.google.com/g/kubevirt-dev/c/lNyu7dH1XFw?hl=en)) | Brussels, Belgium<br> Feb 4-5 | Dec 10 | Dec 20 |
+| [OpenInfra Summit](https://openinfra.dev/summit/vancouver-2023) | Vancouver, Canada<br> Jun 13-15  | Jan 10  | TBA |
 
 
 There's also plenty of events of all sizes listed on the following pages:
