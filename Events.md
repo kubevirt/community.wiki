@@ -4,8 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeCon EU](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/) | Amsterdam, The Netherlands<br> Apr 17-21  | Nov 18  | Feb 8 |
-| [FOSDEM](https://fosdem.org/2023/) | Brussels, Belgium<br> Feb 4-5 | TBA | TBA |
+| [FOSDEM](https://penta.fosdem.org/submission/FOSDEM23)<br> ([KubeVirt info thread](https://groups.google.com/g/kubevirt-dev/c/lNyu7dH1XFw?hl=en)) | Brussels, Belgium<br> Feb 4-5 | Dec 10 | Dec 20 |
 
 
 There's also plenty of events of all sizes listed on the following pages:
