@@ -4,8 +4,8 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [FOSDEM](https://penta.fosdem.org/submission/FOSDEM23)<br> ([KubeVirt info thread](https://groups.google.com/g/kubevirt-dev/c/lNyu7dH1XFw?hl=en)) | Brussels, Belgium<br> Feb 4-5 | Dec 10 | Dec 20 |
 | [OpenInfra Summit](https://openinfra.dev/summit/vancouver-2023) | Vancouver, Canada<br> Jun 13-15  | Jan 10  | TBA |
+| [Container Plumbing Days 2023](https://containerplumbing.org/speakers) | Virtual<br> Mar 4-5 | Jan 23 | Feb 8 |
 
 
 There's also plenty of events of all sizes listed on the following pages:
@@ -17,7 +17,7 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [Highload++ Armenia 22](https://highload.am/2022) | Yerevan, Armenia<br>  Dec 15-16 | [KubeVirt, its networking, and how we brought it to the next level ](https://highload.am/2022/abstracts/9648) | Both |
+| [FOSDEM](https://fosdem.org/2023/)| Brussels, Belgium<br> Feb 4-5 | [Virtualization and IaaS devroom](https://fosdem.org/2023/schedule/events/) | Both<br>[Streaming here](https://fosdem.org/2023/schedule/streaming/) |
 
 
 
