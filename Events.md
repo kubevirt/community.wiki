@@ -17,7 +17,7 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [FOSDEM](https://fosdem.org/2023/)| Brussels, Belgium<br> Feb 4-5 | [Virtualization and IaaS devroom](https://fosdem.org/2023/schedule/events/) | Both<br>[Streaming here](https://fosdem.org/2023/schedule/streaming/) |
+| [FOSDEM](https://fosdem.org/2023/)| Brussels, Belgium<br> Feb 4-5 | [Virtualization and IaaS devroom](https://fosdem.org/2023/schedule/track/virtualization_and_iaas/) | Both<br>[Streaming here](https://fosdem.org/2023/schedule/streaming/) |
 
 
 
