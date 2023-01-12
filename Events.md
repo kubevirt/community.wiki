@@ -4,8 +4,8 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [OpenInfra Summit](https://openinfra.dev/summit/vancouver-2023) | Vancouver, Canada<br> Jun 13-15  | Jan 10  | TBA |
 | [Container Plumbing Days 2023](https://containerplumbing.org/speakers) | Virtual<br> Mar 4-5 | Jan 23 | Feb 8 |
+| [KubeVirt Summit 2023](https://forms.gle/jsctRwyGR4MUcXst6) | Virtual<br> Mar 29-30  | Feb 02  | TBA |
 
 
 There's also plenty of events of all sizes listed on the following pages:
