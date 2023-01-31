@@ -4,7 +4,6 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [Container Plumbing Days 2023](https://containerplumbing.org/speakers) | Virtual<br> Mar 4-5 | Jan 23 | Feb 8 |
 | [KubeVirt Summit 2023](https://forms.gle/jsctRwyGR4MUcXst6) | Virtual<br> Mar 29-30  | Feb 2  | TBA |
 | [Open Source Summit NA 2023](https://events.linuxfoundation.org/open-source-summit-north-america/program/cfp/#overview) | Vancouver, Canada<br> & Virtual<br> May 10-12  | Feb 5  | Mar 9 |
 
