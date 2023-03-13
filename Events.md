@@ -4,8 +4,8 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeVirt Summit 2023](https://forms.gle/jsctRwyGR4MUcXst6) | Virtual<br> Mar 29-30  | Feb 2  | TBA |
-| [Open Source Summit NA 2023](https://events.linuxfoundation.org/open-source-summit-north-america/program/cfp/#overview) | Vancouver, Canada<br> & Virtual<br> May 10-12  | Feb 5  | Mar 9 |
+| [DevConf CZ 23](https://www.devconf.info/cz/) | Brno, Czech Republic<br> June 16-18  | [March 17](https://cfp.devconf.info/submit/48)  | April |
+| [DevConf US 23](https://www.devconf.info/us/) | Boston, United States<br> August 16-19 | [April 3](https://cfp.devconf.info/submit/47)  | June |
 
 
 There's also plenty of events of all sizes listed on the following pages:
@@ -17,7 +17,5 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [FOSDEM](https://fosdem.org/2023/)| Brussels, Belgium<br> Feb 4-5 | [Virtualization and IaaS devroom](https://fosdem.org/2023/schedule/track/virtualization_and_iaas/) | Both<br>[Streaming here](https://fosdem.org/2023/schedule/streaming/) |
-
-
-
+| [KubeVirt Summit 2023](https://community.cncf.io/events/details/cncf-kubevirt-community-presents-kubevirt-summit-2023/) | Virtual<br> Mar 29-30 | All of them!<br> [Full Schedule](https://kubevirt.io/summit/) | Virtual only |
+| [KubeCon EU 23](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/) | Amsterdam, Netherlands<br> Apr 17-21 | [KubeVirt Project Meeting](https://sched.co/1JmjT)<br> [Notes from the Field: A discussion with the KubeVirt End USers](https://sched.co/1HyRz)<br> [How to Develop a Robust Operator for Day-2 (Lesson Learned on KubeVirt/HCO)](https://sched.co/1HybQ)<br> [Running Not Root Made Easy](https://sched.co/1HyaV)<br> [KubeVirt Kiosk in the Project Pavilion](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/project-engagement/#project-pavilion)  | Both |
