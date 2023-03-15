@@ -6,6 +6,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | ---------- | -------------- | ---------------------------- | --------------------- |
 | [DevConf CZ 23](https://www.devconf.info/cz/) | Brno, Czech Republic<br> June 16-18  | [March 17](https://cfp.devconf.info/submit/48)  | April |
 | [DevConf US 23](https://www.devconf.info/us/) | Boston, United States<br> August 16-19 | [April 3](https://cfp.devconf.info/submit/47)  | June |
+| [Open Source Summit EU 23](https://events.linuxfoundation.org/open-source-summit-europe/program/cfp/) | Bilbao, Spain<br>September 19-21 | [May 2](https://linuxfoundation.smapply.io/prog/open_source_summit_europe_2023) | June 29 |
 
 
 There's also plenty of events of all sizes listed on the following pages:
