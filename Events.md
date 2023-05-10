@@ -4,7 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [Open Source Summit EU 23](https://events.linuxfoundation.org/open-source-summit-europe/program/cfp/) | Bilbao, Spain<br>September 19-21 | [May 2](https://linuxfoundation.smapply.io/prog/open_source_summit_europe_2023) | June 29 |
+| [KubeCon NA 23](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/cfp) | Chicago, United States<br>November 6-9 | [June 18](https://sessionize.com/kubecon-cloudnativecon-north-america-2023/) | August 28 |
 
 
 There's also plenty of events of all sizes listed on the following pages:
