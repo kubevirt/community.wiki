@@ -11,6 +11,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 There's also plenty of events of all sizes listed on the following pages:
 * [Linux Foundation Events](https://events.linuxfoundation.org/)
 * [Cloud Native Computing Foundation Community](https://community.cncf.io/)
+* [DevOpsDays](https://devopsdays.org/%20%20)
 
 
 #### Upcoming conferences with one or more KubeVirt sessions:
