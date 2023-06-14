@@ -6,6 +6,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | ---------- | -------------- | ---------------------------- | --------------------- |
 | [KubeCon + Open Source Summit China 23](https://www.lfasiallc.com/kubecon-cloudnativecon-open-source-summit-china/program/call-for-proposals/) | Shanghai, China<br> September 26-28 | [June 18](https://sessionize.com/kubecon-cloudnativecon-oss-china-2023/) | August 2 |
 | [KubeCon NA 23](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/cfp) | Chicago, United States<br>November 6-9 | [June 18](https://sessionize.com/kubecon-cloudnativecon-north-america-2023/) | August 28 |
+| [SFSCON 2023](https://www.sfscon.it) (Free Software Conference) | Bolzano, Italy<br>November 10-11 | [June 30](https://www.sfscon.it/call-4-speakers/) | September |
 
 
 There's also plenty of events of all sizes listed on the following pages:
