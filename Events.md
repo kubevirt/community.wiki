@@ -4,7 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [SFSCON 2023](https://www.sfscon.it) (Free Software Conference) | Bolzano, Italy<br>November 10-11 | [June 30](https://www.sfscon.it/call-4-speakers/) | September |
+| [KCD Austria](https://kcd.smapply.io/prog/kcd_austria_2023/) | Vienna, Austria<br>September 26-27 | [July 30](https://kcd.smapply.io/prog/271338/apply/) | TBA |
 
 
 There's also plenty of events of all sizes listed on the following pages:
