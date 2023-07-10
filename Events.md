@@ -6,7 +6,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | ---------- | -------------- | ---------------------------- | --------------------- |
 | [KCD Austria](https://kcd.smapply.io/prog/kcd_austria_2023/) | Vienna, Austria<br>September 26-27 | [July 30](https://kcd.smapply.io/prog/271338/apply/) | TBA |
 | [KCD Sri Lanka](https://kcd.smapply.io/prog/kcd_sri_lanka_2023_call_for_proposals/) | City TBA, Sri Lanka<br>September 9 | [August 28](https://kcd.smapply.io/prog/271640/apply/) | TBA |
-| [KCD Texas](https://kcd.smapply.io/prog/kcd-texas-2023/) | Texas, United States<br>October 6 | [August 30](https://kcd.smapply.io/prog/271636/apply/) | TBA |
+| [KCD Texas](https://kcd.smapply.io/prog/kcd-texas-2023/) | Irving, United States<br>October 6 | [August 30](https://kcd.smapply.io/prog/271636/apply/) | TBA |
 <!-- | [KCD Denmark](https://kcd.smapply.io/prog/kcd_denmark_2023/) | Aarhus, Denmark<br>November 14 | [September 14]() | TBA | -->
 
 
