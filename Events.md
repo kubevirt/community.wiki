@@ -20,3 +20,4 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
+| [Flock](https://flocktofedora.org/) | Cork, Ireland<br>August 2-4 | [Building KubeVirt CI with CentOS Stream](https://sched.co/1Or5A) | Both |
