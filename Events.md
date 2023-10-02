@@ -19,6 +19,5 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [KubeCon China 23](https://www.lfasiallc.com/kubecon-cloudnativecon-open-source-summit-china/) | Shanghai, China<br>September 26-28 | [KubeVirt v1.0: What It Means from an End-User Perspective](https://sched.co/1PTKr)<br>[KubeVirt on Arm: Enhancing Virtualization Capabilities Within the Kubernetes Ecosystem](https://sched.co/1PTGA) | In-Person |
-| [KubeCon NA 2023](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Chicago, United States<br>November 6-9 | KubeVirt Project Meeting (Nov 6, 10:30-12:30)<br>[We Finally Released KubeVirt V1.0. Now What?](https://sched.co/1R2q6)<br>KubeVirt booth in Project Pavilion | Both |
+| [KubeCon NA 2023](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Chicago, United States<br>November 6-9 | KubeVirt Project Meeting (Nov 6, 10:30-12:30)<br>[We Finally Released KubeVirt V1.0. Now What?](https://sched.co/1R2q6)<br>[KubeVirt booth in Project Pavilion](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/project-engagement/#floor-plan) | Both |
 | [SFSCON](https://www.sfscon.it/) | Bolzano, Italy<br>November 10-11 | [Squash the flakes! how to minimize the impact of flaky tests](https://www.sfscon.it/talks/squash-the-flakes/) | In-Person |
