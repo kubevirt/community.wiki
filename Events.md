@@ -5,6 +5,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
 | [SCaLE 21x](https://www.socallinuxexpo.org/scale/21x)<br>(Also includes colocated KCD & DevOps Day) | Los Angeles, United States<br>March 14-17 | [November 1](https://www.socallinuxexpo.org/scale/21x/cfp) | Dec 1 |
+| [KCD São Paulo](https://kcd.smapply.io/prog/sp-brazil-cfp/?_hsmi=277324985) | São Paulo, Brazil<br>January 26-27 | [November 5](https://kcd.smapply.io/prog/274745/apply/) | TBA |
 | [KCD Oslo](https://community.cncf.io/events/details/cncf-kcd-norway-presents-kcd-oslo-2024/) | Oslo, Norway<br>January 24-25 | [November 13](https://kcd.smapply.io/prog/kcd_oslo_2024_cfp/) | TBA |
 | [KubeCon + CloudNativeCon EU 24](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/) | Paris, France<br>March 19-22 | [November 26](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/?_hsmi=274825196) | January 24 |
 
