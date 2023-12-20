@@ -4,7 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-<!-- | [FOSDEM](https://fosdem.org/2024/)<br>[Virt & Cloud Infra devroom](https://mail.google.com/mail/u/0/#search/fosdem+devroom/FMfcgzGwHfkjxQRvfMGwkwwFvNmskLKh) | Brussels, Belgium<br>February 3-4 | [December 8](https://pretalx.fosdem.org/fosdem-2024/cfp) | Dec 15 | -->
+| [DevConf CZ 24](https://www.devconf.info/cz/) | Brno, Czechia<br>June 13-15 | [March 3](https://pretalx.com/devconf-cz-2024/cfp) | Apr 8-14 |
 
 
 
