@@ -4,6 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
+| [Open Source Summit NA 24](https://events.linuxfoundation.org/open-source-summit-north-america) | Seattle, United States<br>Apr 16-18 | [January 14](https://events.linuxfoundation.org/open-source-summit-north-america/program/cfp/) | Feb 15 |
 | [DevConf CZ 24](https://www.devconf.info/cz/) | Brno, Czechia<br>June 13-15 | [March 3](https://pretalx.com/devconf-cz-2024/cfp) | Apr 8-14 |
 
 
