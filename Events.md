@@ -19,5 +19,5 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-|[FOSDEM 24](https://fosdem.org/2024/schedule/)| Brussels, Belgium<br>February 03-04 | [Virtualization and Cloud Infra devroom](https://fosdem.org/2024/schedule/track/virtualization-and-cloud-infrastructure/) |  |
+|[FOSDEM 24](https://fosdem.org/2024/schedule/)| Brussels, Belgium<br>February 03-04 | [Virtualization and Cloud Infra devroom](https://fosdem.org/2024/schedule/track/virtualization-and-cloud-infrastructure/)<br>[Testing and Continuous delivery devroom](https://fosdem.org/2024/schedule/track/testing-continuous-delivery/) |  |
 |[KubeCon EU 24](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/)| Paris, France<br>March 19-22 | Schedule to be announced but we'll be there! | Both |
