@@ -70,6 +70,24 @@ Mentors: Antonio Cardace <acardace@redhat.com>, Luboslav Pivarc <lpivarc@redhat.
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/256) for more information on the project, expanded scope and timeline, and to ask questions.**
 
+### 3. Rewrite KubeVirtCI into GO
+**GitHub issue**: https://github.com/kubevirt/community/issues/257
+
+**Description** <br />
+[KubevirtCI](https://github.com/kubevirt/kubevirtci) is core project of Kubevirt that allow us to provision ephemeral clusters for our CI. There are 2 types clusters that we usually need and can be provisioned, a VM based cluster or a Kind cluster. These differ because a VM cluster needs a a pre-provisioned VM images that contain everything needed to launch Kubernetes cluster within the VM. The provisioned image is split to 2 parts, a base OS image which is then enhanced by relevant Kubernetes binaries. Each Kubernetes version will therefore have a new unique image.
+
+**Expected outcomes** <br />
+The goal of this project is to allow easy provisioning of the base image and to build a specific Kubernetes versions on top of it. The current project KubevirtCI can be used for inspiration but the result of this project should be a library/framework written in the Go language. It should allow us to carry less duplicates between each Kubernetes versions and allow for wider contributions than a bash-based project.
+
+**Project requirements** <br />
+Project size: 12 weeks <br />
+Size: Medium/Large <br />
+Required skills: GoLang programming, bash, and scripting skills <br />
+Desirable skills: Virtualization <br />
+Mentors: Luboslav Pivarc <lpivarc@redhat.com>, Antonio Cardace <acardace@redhat.com>
+
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/257) for more information on the project, how to get started, and to ask questions.**
+
 ### Custom project proposals
 
 You can submit your own project idea by emailing the [kubevirt-dev Google Group](https://groups.google.com/forum/#!forum/kubevirt-dev) and CC'ing Andrew Burden <aburden@redhat.com>.
