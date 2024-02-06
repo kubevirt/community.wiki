@@ -49,6 +49,27 @@ Mentors: Alice Frosi <afrosi@redhat.com>,  Victor Toso de Carvalho <vtosodec@red
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/254) for more information on the project, how to get started, and to ask questions.**
 
+### 2. Unification of Container Disk and Hotplug Features in Kubevirt
+
+**GitHub issue**: https://github.com/kubevirt/community/issues/256
+
+**Description** <br />
+Kubevirt boasts several innovative features, with Container Disk and Hotplug of Persistent Volume Claims (PVC) standing out among them. Both functionalities essentially involve finding a disk on the host, binding it to the running Pod, and subsequently to a Virtual Machine. However, the current implementation of these features lacks code uniformity, posing challenges to project maintainability and increasing the likelihood of similar bugs requiring distinct patches.
+
+**Expected outcomes** <br />
+The primary objective of this project is to streamline and unify the implementation of Container Disk and Hotplug features within Kubevirt. By establishing a common interface for interacting with the underlying filesystem, we aim to significantly reduce and simplify the existing codebase.
+
+The successful unification of Container Disk and Hotplug features will not only result in a more maintainable and streamlined codebase but will also contribute to making KubeVirt more cohesive and efficient.
+
+**Project requirements** <br />
+Project size: 8 weeks  <br />
+Size: Medium  <br />
+Required skills: Kubernetes knowledge and GoLang programming skills  <br />
+Desirable skills: KubeVirt  <br />
+Mentors: Antonio Cardace <acardace@redhat.com>, Luboslav Pivarc <lpivarc@redhat.comlpivarc@redhat.com>
+
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/256) for more information on the project, expanded scope and timeline, and to ask questions.**
+
 ### Custom project proposals
 
 You can submit your own project idea by emailing the [kubevirt-dev Google Group](https://groups.google.com/forum/#!forum/kubevirt-dev) and CC'ing Andrew Burden <aburden@redhat.com>.
