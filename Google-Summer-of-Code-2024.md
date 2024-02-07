@@ -94,7 +94,7 @@ You can submit your own project idea by emailing the [kubevirt-dev Google Group]
 
 If a mentor from the KubeVirt community supports the proposed project idea, we can add it to the KubeVirt project ideas list.
 
-## How and where to search help
+## How and where to find help
 First, try to check [KubeVirt documentation](https://github.com/kubevirt/kubevirt/tree/main/docs), we cover many topics and you might already find some of the answers. If there is something unclear, feel free to open an issue and a PR. This is already a great start to getting in touch with the process. <br />
 For questions related to KubeVirt and not strictly to the GSoc program, try to use the [#kubevirt-dev Slack channel](https://kubernetes.slack.com/archives/C0163DT0R8X) in the [Kubernetes workspace](https://slack.kubernetes.io/) and [GitHub issues](https://github.com/kubevirt/kubevirt/issues) as much as possible. Your question can be useful for other people, and the mentors might have a limited amount of time. It is also important to interact with the community as much as possible. <br />
 You can also search the Slack channel archive to see if others have previously encountered the same issue.
