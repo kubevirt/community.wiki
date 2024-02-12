@@ -54,7 +54,7 @@ Mentors: Alice Frosi <afrosi@redhat.com>,  Victor Toso de Carvalho <vtosodec@red
 **GitHub issue**: https://github.com/kubevirt/community/issues/256
 
 **Description** <br />
-Kubevirt boasts several innovative features, with Container Disk and Hotplug of Persistent Volume Claims (PVC) standing out among them. Both functionalities essentially involve finding a disk on the host, binding it to the running Pod, and subsequently to a Virtual Machine. However, the current implementation of these features lacks code uniformity, posing challenges to project maintainability and increasing the likelihood of similar bugs requiring distinct patches.
+[Kubevirt](https://github.com/kubevirt/kubevirt) boasts several innovative features, with [Container Disk](https://kubevirt.io/user-guide/virtual_machines/disks_and_volumes/#containerdisk) and [Hotplug of Persistent Volume Claims](https://kubevirt.io/user-guide/operations/hotplug_volumes/#hotplug-volumes) (PVC) standing out among them. Both functionalities essentially involve finding a disk on the host, binding it to the running Pod, and subsequently to a Virtual Machine. However, the current implementation of these features lacks code uniformity, posing challenges to project maintainability and increasing the likelihood of similar bugs requiring distinct patches.
 
 **Expected outcomes** <br />
 The primary objective of this project is to streamline and unify the implementation of Container Disk and Hotplug features within Kubevirt. By establishing a common interface for interacting with the underlying filesystem, we aim to significantly reduce and simplify the existing codebase.
