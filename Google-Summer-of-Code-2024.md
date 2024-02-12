@@ -41,8 +41,8 @@ To support this new Kubernetes API, the project must research and suggest ways t
 A successful project will implement a POC for an example device that is already available in Kubevirt infrastructure. The outcome of this project will provide a base for future integration of DRA, once the API reaches maturity.
 
 **Project requirements** <br />
-Project size: 12 weeks <br />
-Size: Large <br />
+Project size: 300 hours (Large) <br />
+Difficulty: Hard <br />
 Required skills: Kubernetes knowledge and GoLang programming skills <br />
 Desirable skills: Virtualization <br />
 Mentors: Alice Frosi <afrosi@redhat.com>,  Victor Toso de Carvalho <vtosodec@redhat.com>, Luboslav Pivarc <lpivarc@redhat.com> 
@@ -62,8 +62,8 @@ The primary objective of this project is to streamline and unify the implementat
 The successful unification of Container Disk and Hotplug features will not only result in a more maintainable and streamlined codebase but will also contribute to making KubeVirt more cohesive and efficient.
 
 **Project requirements** <br />
-Project size: 8 weeks  <br />
-Size: Medium  <br />
+Project size: 175 hours (Medium)  <br />
+Difficulty: Intermediate  <br />
 Required skills: Kubernetes knowledge and GoLang programming skills  <br />
 Desirable skills: KubeVirt  <br />
 Mentors: Antonio Cardace <acardace@redhat.com>, Luboslav Pivarc <lpivarc@redhat.comlpivarc@redhat.com>
@@ -80,8 +80,8 @@ Mentors: Antonio Cardace <acardace@redhat.com>, Luboslav Pivarc <lpivarc@redhat.
 The goal of this project is to allow easy provisioning of the base image and to build a specific Kubernetes versions on top of it. The current project KubevirtCI can be used for inspiration but the result of this project should be a library/framework written in the Go language. It should allow us to carry less duplicates between each Kubernetes versions and allow for wider contributions than a bash-based project.
 
 **Project requirements** <br />
-Project size: 12 weeks <br />
-Size: Medium/Large <br />
+Project size: 300 hours (Large) <br />
+Difficulty: Intermediate <br />
 Required skills: GoLang programming, bash, and scripting skills <br />
 Desirable skills: Virtualization <br />
 Mentors: Luboslav Pivarc <lpivarc@redhat.com>, Antonio Cardace <acardace@redhat.com>
