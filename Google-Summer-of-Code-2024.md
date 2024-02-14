@@ -41,7 +41,7 @@ To support this new Kubernetes API, the project must research and suggest ways t
 A successful project will implement a POC for an example device that is already available in Kubevirt infrastructure. The outcome of this project will provide a base for future integration of DRA, once the API reaches maturity.
 
 **Project requirements** <br />
-Project size: 300 hours (Large) <br />
+Project size: 350 hours (Large) <br />
 Difficulty: Hard <br />
 Required skills: Kubernetes knowledge and GoLang programming skills <br />
 Desirable skills: Virtualization <br />
@@ -80,7 +80,7 @@ Mentors: Antonio Cardace <acardace@redhat.com>, Luboslav Pivarc <lpivarc@redhat.
 The goal of this project is to allow easy provisioning of the base image and to build a specific Kubernetes versions on top of it. The current project KubevirtCI can be used for inspiration but the result of this project should be a library/framework written in the Go language. It should allow us to carry less duplicates between each Kubernetes versions and allow for wider contributions than a bash-based project.
 
 **Project requirements** <br />
-Project size: 300 hours (Large) <br />
+Project size: 350 hours (Large) <br />
 Difficulty: Intermediate <br />
 Required skills: GoLang programming, bash, and scripting skills <br />
 Desirable skills: Virtualization <br />
