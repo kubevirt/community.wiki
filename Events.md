@@ -5,6 +5,11 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
 | [DevConf CZ 24](https://www.devconf.info/cz/) | Brno, Czechia<br>June 13-15 | [March 3](https://pretalx.com/devconf-cz-2024/cfp) | Apr 8-14 |
+| [KCD - Pune](https://kcdpune.in/) | Pune, India<br>April 13 | [Mar 4](https://sessionize.com/kcd-pune-2024?_hsmi=295302163) | |
+| [KCD - Czech & Slovak](https://community.cncf.io/events/details/cncf-kcd-czech-slovak-presents-kcd-czech-slovak-2024/) | Prague, Czechia<br>June 6-7 | [Mar 31](https://sessionize.com/kcd-czech-slovak-2024?_hsmi=295302163) | | 
+| [KCD - Munich](https://www.kcdmunich.de/) | Munich, Germany<br>July 1-2 | [Mar 31](https://sessionize.com/kcd-munich-2024-cfp?_hsmi=295302163) | |
+| [KCD - Zurich ](https://kcdzurich.ch/) | Zurich, Switzerland<br>June 13 | [Mar 31](https://sessionize.com/kcd-zurich-2024/?_hsmi=295302163) | |
+| [KCD - Bologna](https://kcd.pizza/) | Bologna, Italy<br>June 20 | [Apr 4](https://sessionize.com/kcd-italy-2024?_hsmi=295302163) | |
 
 
 
@@ -18,5 +23,5 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-|[FOSDEM 24](https://fosdem.org/2024/schedule/)| Brussels, Belgium<br>February 03-04 | [One SDN to connect them all](https://fosdem.org/2024/schedule/event/fosdem-2024-1708-one-sdn-to-connect-them-all/)<br>[Operating Kubernetes Across Hypervisors with Cluster API & GitOps](https://fosdem.org/2024/schedule/event/fosdem-2024-2129-operating-kubernetes-across-hypervisors-with-cluster-api-gitops/)<br>[Instant Ramen: Quick and easy multi-cluster Kubernetes development on your laptop](https://fosdem.org/2024/schedule/event/fosdem-2024-3256-instant-ramen-quick-and-easy-multi-cluster-kubernetes-development-on-your-laptop/)<br>[squash the flakes! - how to minimize the impact of flaky tests](https://fosdem.org/2024/schedule/event/fosdem-2024-1805-squash-the-flakes-how-to-minimize-the-impact-of-flaky-tests/)|  |
 |[KubeCon EU 24](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/)| Paris, France<br>March 19-22 |[Sponsored Keynote: A Cloud Native Overture to Enterprise End User Adoption](https://sched.co/1YhIE)<br>[How KubeVirt Improves Performance with CI-Driven Benchmarking, and You Can Too](https://sched.co/1YhiB)<br>[Contribfest: The PRs Must Flow - A KubeVirt Contributor Workshop](https://sched.co/1YkSg)<br>And you can find us at the Project Pavilion! | Both |
+| [DevOps Pro Europe 2024](https://devopspro.lt/) | Vilnius, Lithuania<br>May 20-24 | [KubeVirt - making running virtual machines in a kubernetes cluster a mainstream activity](https://events.pinetool.ai/3152/#sessions/104758) | Both |
