@@ -4,8 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [DevConf CZ 24](https://www.devconf.info/cz/) | Brno, Czechia<br>June 13-15 | [March 3](https://pretalx.com/devconf-cz-2024/cfp) | Apr 8-14 |
-| [KCD - Pune](https://kcdpune.in/) | Pune, India<br>April 13 | [Mar 4](https://sessionize.com/kcd-pune-2024?_hsmi=295302163) | |
+| [DevConf CZ 24](https://www.devconf.info/cz/) | Brno, Czechia<br>June 13-15 | [March 10](https://pretalx.com/devconf-cz-2024/cfp) | Apr 8-14 |
 | [All Things Open](https://allthingsopen.org/) | Raleigh, United States<br>October 27-29 | [Mar 22](https://allthingsopen.org/call-for-papers/) | Apr 15 |
 | [Container Days](https://www.containerdays.io/containerdays-conference-2024/) | Hamburg, Germany<br>September 2-4 | [Mar 31](https://www.containerdays.io/containerdays-conference-2024/call-for-papers/) | April |
 | [KCD - Czech & Slovak](https://community.cncf.io/events/details/cncf-kcd-czech-slovak-presents-kcd-czech-slovak-2024/) | Prague, Czechia<br>June 6-7 | [Mar 31](https://sessionize.com/kcd-czech-slovak-2024?_hsmi=295302163) | | 
