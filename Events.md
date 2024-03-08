@@ -11,6 +11,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | [KCD - Munich](https://www.kcdmunich.de/) | Munich, Germany<br>July 1-2 | [Mar 31](https://sessionize.com/kcd-munich-2024-cfp?_hsmi=295302163) | |
 | [KCD - Zurich ](https://kcdzurich.ch/) | Zurich, Switzerland<br>June 13 | [Mar 31](https://sessionize.com/kcd-zurich-2024/?_hsmi=295302163) | |
 | [KCD - Bologna](https://kcd.pizza/) | Bologna, Italy<br>June 20 | [Apr 4](https://sessionize.com/kcd-italy-2024?_hsmi=295302163) | |
+| [DevConf US 24](http://devconf.us/) | Boston, United States<br>August 14-16 | [April 8](https://pretalx.com/devconf-us-2024/cfp) | May 13-17 |
 
 
 
