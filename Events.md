@@ -4,13 +4,11 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [Container Days](https://www.containerdays.io/containerdays-conference-2024/) | Hamburg, Germany<br>September 2-4 | [Mar 31](https://www.containerdays.io/containerdays-conference-2024/call-for-papers/) | April |
-| [KCD - Czech & Slovak](https://community.cncf.io/events/details/cncf-kcd-czech-slovak-presents-kcd-czech-slovak-2024/) | Prague, Czechia<br>June 6-7 | [Mar 31](https://sessionize.com/kcd-czech-slovak-2024?_hsmi=295302163) | | 
-| [KCD - Munich](https://www.kcdmunich.de/) | Munich, Germany<br>July 1-2 | [Mar 31](https://sessionize.com/kcd-munich-2024-cfp?_hsmi=295302163) | |
-| [KCD - Zurich ](https://kcdzurich.ch/) | Zurich, Switzerland<br>June 13 | [Mar 31](https://sessionize.com/kcd-zurich-2024/?_hsmi=295302163) | |
-| [KCD - Bologna](https://kcd.pizza/) | Bologna, Italy<br>June 20 | [Apr 4](https://sessionize.com/kcd-italy-2024?_hsmi=295302163) | |
-| [DevConf US 24](http://devconf.us/) | Boston, United States<br>August 14-16 | [April 8](https://pretalx.com/devconf-us-2024/cfp) | May 13-17 |
+| [DevConf US 24](http://devconf.us/) | Boston, United States<br>August 14-16 | [April 22](https://pretalx.com/devconf-us-2024/cfp) | May 13-17 |
+| [KubeCon + CloudNativeCon China 24](https://events.linuxfoundation.org/kubecon-cloudnativecon-open-source-summit-ai-dev-china/?_hsmi=301394076) | Hong Kong<br>August 21-23 | [May 5](https://sessionize.com/kc-cnc-oss-ai-dev-china-2024/) | June 12 |
 | [KubeVirt Summit](https://kubevirt.io/summit) | Virtual<br>June 25-26 | [May 20](https://docs.google.com/forms/d/e/1FAIpQLSeELmfpD_20kZnrciXkdSdDS_MLFLN9xSaZDKptNPjg3JGLaA/viewform) | End of May |
+| [KubeCon + CloudNativeCon NA 24](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/?_hsmi=301394076) | Salt Lake City, United States<br>November 12-15 | [June 9](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/cfp/) | August 14 |
+
 
 
 
