@@ -4,7 +4,6 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeCon + CloudNativeCon China 24](https://events.linuxfoundation.org/kubecon-cloudnativecon-open-source-summit-ai-dev-china/?_hsmi=301394076) | Hong Kong<br>August 21-23 | [May 5](https://sessionize.com/kc-cnc-oss-ai-dev-china-2024/) | June 12 |
 | [KubeVirt Summit](https://kubevirt.io/summit) | Virtual<br>June 25-26 | [May 20](https://docs.google.com/forms/d/e/1FAIpQLSeELmfpD_20kZnrciXkdSdDS_MLFLN9xSaZDKptNPjg3JGLaA/viewform) | End of May |
 | [KubeCon + CloudNativeCon NA 24](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/?_hsmi=301394076) | Salt Lake City, United States<br>November 12-15 | [June 9](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/cfp/) | August 14 |
 
@@ -20,3 +19,4 @@ There's also plenty of events of all sizes listed on the following pages:
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
 | [DevOps Pro Europe 2024](https://devopspro.lt/) | Vilnius, Lithuania<br>May 20-24 | [KubeVirt - making running virtual machines in a kubernetes cluster a mainstream activity](https://events.pinetool.ai/3152/#sessions/104758) | Both |
+| [DevConf CZ 2024](https://www.devconf.info/cz/) | Brno, Czechia<br>June 13-15 | [Streamlining the KubeVirt VM creation - Where are we now?](https://pretalx.com/devconf-cz-2024/talk/WPWMY7/)<br>[Stairway to developer heaven - AKA how to advertise a feature](https://pretalx.com/devconf-cz-2024/talk/XAHJEP/)<br>[Device passthrough in KubeVirt](https://pretalx.com/devconf-cz-2024/talk/JWGCKX/)<br>[What the swap?! Swap on k8s: current status and future plans](https://pretalx.com/devconf-cz-2024/talk/KUD3WB/)<br>[Teaching an old (CNI) dog new (STATUS and GARBAGE COLLECT) tricks](https://pretalx.com/devconf-cz-2024/talk/DYTV8A/)<br>[Coding with (my) Kids](https://pretalx.com/devconf-cz-2024/talk/JQSKNV/) | Both |
