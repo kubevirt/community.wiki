@@ -4,8 +4,6 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KVM Forum 2024](https://kvm-forum.qemu.org/2024/)| Brno, Czechia<br>September 22-23 | [June 8](https://pretalx.com/kvm-forum-2024/cfp) | TBA |
-| [KubeCon + CloudNativeCon NA 24](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/?_hsmi=301394076) | Salt Lake City, United States<br>November 12-15 | [June 9](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/cfp/) | August 14 |
 
 
 There's also plenty of events of all sizes listed on the following pages:
