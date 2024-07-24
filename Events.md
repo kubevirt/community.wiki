@@ -17,4 +17,5 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [ContainerDays](https://www.containerdays.io/containerdays-conference-2024/)| Hamburg, Germany<br>September 3-4 | [Elephant in the Room](https://www.containerdays.io/containerdays-conference-2024/agenda/) | In-person |
+| [KubeCon China 2024](https://events.linuxfoundation.org/kubecon-cloudnativecon-open-source-summit-ai-dev-china/) | Hong Kong, China<br>August 21-23 | [KubeVirt Community Update](https://sched.co/1eYcd) | In-person |
+| [ContainerDays](https://www.containerdays.io/containerdays-conference-2024/)| Hamburg, Germany<br>September 3-4 | [Elephant in the Room](https://www.containerdays.io/containerdays-conference-2024/agenda/) | In-person | 
