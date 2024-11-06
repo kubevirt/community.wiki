@@ -5,6 +5,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
 | [KubeCon EU25](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/) | London, England<br>1-4 April | [24 November](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/) | 15 January, 2025 |
+| [FOSDEM 2025](https://fosdem.org/2025/news/2024-10-28-devrooms-announced/) | Brussels, Belgium<br>1-2 February | [01 December](https://pretalx.fosdem.org/fosdem-2025/cfp) | 15 December, 2025 |
 
 
 There's also plenty of events of all sizes listed on the following pages:
