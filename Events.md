@@ -19,3 +19,4 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
+| [Kubecon NA 2024](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Salt Lake City, USA<br>12-15 November | * [KubeVirt: Enhancements and the Road Ahead](https://sched.co/1hoy6)<br>* [A Tale of 2 Drivers: GPU Configuration on the Fly Using DRA](https://sched.co/1i7lw) | In-person |
