@@ -18,4 +18,4 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [FOSDEM 2025](https://fosdem.org/2025/) | Brussles, Belgium<br>1-2 February | * KubeVirt part of CNCF Stand | In-person |
+| [FOSDEM 2025](https://fosdem.org/2025/) | Brussels, Belgium<br>1-2 February | * KubeVirt part of CNCF Stand | In-person |
