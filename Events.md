@@ -4,10 +4,10 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [Container Days](https://www.containerdays.io/containerdays-conference-2025/) | Hamburg, Germany<br>September 9-11 | [March 31](https://www.containerdays.io/containerdays-conference-2025/call-for-papers/) | May |
 | [KubeCon + CloudNativeCon<br>China 2025](https://events.linuxfoundation.org/kubecon-cloudnativecon-china/) | Hong Kong, China<br>June 10-11 | [February 2](https://sessionize.com/kubecon-cloudnativecon-china-2025) | March 12 |
 | [KubeCon + CloudNativeCon<br>Japan 2025](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/) | Tokyo, Japan<br>June 16-17 | [February 2](https://sessionize.com/kubecon-cloudnativecon-japan-2025) | March 19 |
 | [KubeCon + CloudNativeCon<br>India 2025](https://events.linuxfoundation.org/kubecon-cloudnativecon-india/) | Hyderabad, India<br>Aug 6-7 | [March 23](https://events.linuxfoundation.org/kubecon-cloudnativecon-india/program/cfp/#submit-your-talk) | May 7 |
+| [Container Days](https://www.containerdays.io/containerdays-conference-2025/) | Hamburg, Germany<br>September 9-11 | [March 31](https://www.containerdays.io/containerdays-conference-2025/call-for-papers/) | May |
 
 There's also plenty of events of all sizes listed on the following pages:
 * [List of open KCDs](https://sessionize.com/2024-kcd-open-call-for-proposals/)
