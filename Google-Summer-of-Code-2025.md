@@ -67,7 +67,7 @@ Mentors: Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/386) for more information on the project, how to get started, and to ask questions.**
 
 ### 3. Self-sufficient virt-handler
-**GitHub issue**: <To be updated>
+**GitHub issue**: https://github.com/kubevirt/community/issues/388
 
 **Description** <br />
 Kubevirt is a Kubernetes extension to run vVirtual machines on Kubernetes clusters leveraging Libvirt + Qemu & KVM stack. It does this by exposing a custom resource called `VirtualMachine` which is then translated into a Pod. This Pod is treated as any other application Pods, and includes a monitoring process, virt-launcher, that manages the Libvirt+Qemu processes. The virt-launcher exposes a command grpc server for managing the virtual machine and has a notify client (see below notify server) through which it sends domain (virtual machine state) events and Kubernetes events.  
@@ -86,11 +86,11 @@ Required skills: Golang <br />
 Desirable skills: Kubernetes, GRPC, Unix <br />
 Mentor: Ľuboslav Pivarč <lpivarc@redhat.com>, Co-mentor: Victor Toso <victortoso@redhat.com>
 
-**See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/388) for more information on the project, how to get started, and to ask questions.**
 
 
 ### 4. Early enablement of CBOR
-**GitHub issue**: <To be updated>
+**GitHub issue**: https://github.com/kubevirt/community/issues/389
 
 **Description** <br />
 Kubevirt is a Kubernetes extension to run Virtual machines on Kubernetes clusters leveraging Libvirt + Qemu & KVM stack. It does this by exposing custom resources (defined by Custom Resource Definition, also known as CRD) called VirtualMachine, VirtualMachineInstance, as well as resources for backpups and other features. 
@@ -111,7 +111,7 @@ Required skills: Golang <br />
 Desirable skills: Kubernetes <br />
 Mentor: Ľuboslav Pivarč lpivarc@redhat.com, Co-mentor: Pending
 
-**See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/389) for more information on the project, how to get started, and to ask questions.**
 
 ### Custom project proposals
 
