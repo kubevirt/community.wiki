@@ -43,14 +43,28 @@ Mentors: Alice Frosi: <afrosi@redhat.com>, German Maglione: <gmaglion@redhat.com
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/384) for more information on the project, how to get started, and to ask questions.**
 
 
-### 1.
-**GitHub issue**: 
+### 2. Adding emulated BMC support to KubeVirt (KubeVirtBMC)
+**GitHub issue**: https://github.com/kubevirt/community/issues/386
 
 **Description** <br />
+KubeVirt is a virtualization API for Kubernetes, that allows to run virtual machine-based workloads on Kubernetes. [1]
+
+Often times, developers require the ability to deploy applications or systems in local virtual environments like bare-metal ones. Existing solutions involve libvirt domains or QEMU VMs with Basedband Management Controller (BMC) emulators, which are not directly compatible with KubeVirt, necessitating a Kubernetes-native solution. The original RFE [2] was followed up by an implementation of a BMC emulator for KubeVirt named KubeVirtBMC [3].
+
+KubeVirtBMC facilitates the deployment of software/applications/platforms such as OpenShift and OpenStack - whose installers typically require communication with bare-metal out-of-band management protocols like IPMI and Redfish - in KubeVirt VMs for development, testing, and debugging purposes, similar to the functionality provided by VirtualBMC [4] and sushy-emulator [5] but within a Kubernetes context.
+
+As a result, a KubeVirt feature proposal was created and accepted [6], which now needs to be implemented. The proposal is divided into four phases, with work on phase one having already begun.
 
 **Expected outcomes** <br />
+The project goal is to transfer KubeVirtBMC into the KubeVirt organization and to continue the development of a native BMC emulator for KubeVirt as laid out in the accepted proposal. Phases one to three of the proposal should be completed, while phase four is optional.
 
 **Project requirements** <br />
+Project size: 350 hours <br />
+Difficult: Hard <br />
+Required skills: Kubernetes knowledge, GoLang programming skills, possibly experience with BMCs and the IPMI/Redfish protocols <br />
+Mentors: Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com), Zespre Chang [starbops@zespre.com](mailto:starbops@zespre.com)
+
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/386) for more information on the project, how to get started, and to ask questions.**
 
 ### 1.
 **GitHub issue**: 
