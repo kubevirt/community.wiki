@@ -20,14 +20,28 @@ See the [Google Summer of Code timeline](https://developers.google.com/open-sour
 
 KubeVirt is proposing the following project ideas as starting points for GSoC contributors to develop their own project applications.
 
-### 1.
-**GitHub issue**: 
+### 1. Dynamic attachment and removal of filesystem volumes
+**GitHub issue**: https://github.com/kubevirt/community/issues/384
 
 **Description** <br />
+Direct directory sharing between a virtual machine and the host is made possible by filesystem devices. Pods and virtual machines can share the same Persistent Volume Claim thanks to this [virtiofs](https://virtio-fs.gitlab.io/). For instance, the capability to hotplugging an extra directory might be utilized to obtain diagnostic information from the VM and thereafter examine it.
+
+While attaching a disk to a running virtual machine dynamically is standard for VMs, it is an uncommon operation for pods. 
+KubeVirt has already implemented the capability for hotplugging disks and LUNs, but it does not yet have the functionality to add or remove filesystems from a virtual machine. The volume hotplug/unplug feature isn’t supported natively by Kubernetes. KubeVirt mechanism relies on an additional pod known as the attachment pod to schedule and attach storage to the specific node where the VM is operating. Then, the storage is hotplug through Libvirt api.
+
+In addition, virtiofs is deployed in a separate container which is usually started together with the pod. However, in the case of hotplug, the pod cannot be dynamically modified with extra containers. This is a further challenge which needs to be taken into account during the design proposal.
 
 **Expected outcomes** <br />
+The project goal is to propose and develop a solution based on the current approach of the attachment pod which supports filesystem volume types. 
 
 **Project requirements** <br />
+Project size: 350 hours <br />
+Difficult: Hard <br />
+Required skills: Kubernetes knowledge and GoLang programming skills <br />
+Mentors: Alice Frosi: <afrosi@redhat.com>, German Maglione: <gmaglion@redhat.com>
+
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/384) for more information on the project, how to get started, and to ask questions.**
+
 
 ### 1.
 **GitHub issue**: 
