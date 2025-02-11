@@ -66,29 +66,56 @@ Mentors: Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/386) for more information on the project, how to get started, and to ask questions.**
 
-### 1.
-**GitHub issue**: 
+### 3. Self-sufficient virt-handler
+**GitHub issue**: <To be updated>
 
 **Description** <br />
+Kubevirt is a Kubernetes extension to run vVirtual machines on Kubernetes clusters leveraging Libvirt + Qemu & KVM stack. It does this by exposing a custom resource called `VirtualMachine` which is then translated into a Pod. This Pod is treated as any other application Pods, and includes a monitoring process, virt-launcher, that manages the Libvirt+Qemu processes. The virt-launcher exposes a command grpc server for managing the virtual machine and has a notify client (see below notify server) through which it sends domain (virtual machine state) events and Kubernetes events.  
+
+Each node in the cluster is running a node agent, called virt-handler. The virt-handler is using the command servers of virt-launchers to manage virtual machines. It is also providing a notify server that collects domain and Kubernetes events from launchers in order to obtain internal state of virtual machines.
+
+The hard dependencies on OS, file system, presence of virt-launcher Pod and GRPC servers make it hard to run virt-handler independently inside unprivileged Pod without the presence of virt-launcher. The goal of this project is to run virt-handler inside an unprivileged Pod and simulate a virt-launcher so that no Pod for virt-launcher needs to exist.
 
 **Expected outcomes** <br />
+The main goal of this project is to create a proof of concept to run virt-handler in an unprivileged Pod without virt-launcher Pods to be running on the same host. This will enable scalability testing with significantly less resources required. 
 
 **Project requirements** <br />
+Project size: 350 hours <br />
+Difficulty: Hard <br />
+Required skills: Golang <br />
+Desirable skills: Kubernetes, GRPC, Unix <br />
+Mentor: Ľuboslav Pivarč <lpivarc@redhat.com>, Co-mentor: Victor Toso <victortoso@redhat.com>
 
-### 1.
-**GitHub issue**: 
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
+
+
+### 4. Early enablement of CBOR
+**GitHub issue**: <To be updated>
 
 **Description** <br />
+Kubevirt is a Kubernetes extension to run Virtual machines on Kubernetes clusters leveraging Libvirt + Qemu & KVM stack. It does this by exposing custom resources (defined by Custom Resource Definition, also known as CRD) called VirtualMachine, VirtualMachineInstance, as well as resources for backpups and other features. 
+
+From the beginning, Kubernetes supported only json or yaml format for custom resources, in fact that was a default for core API types as well. Support for Protocol Buffers (protobuf) was introduced for core API types while CRDs were left with json/yaml because they required a schema. The protobuf helped to scale Kubernetes beyond limitations presented in the past. Kubernetes 1.32 introduced Alpha support of CBOR (Concise Binary Object Representation) for CRDs, promising a more compact format and further aiding scalability of Kubernetes and related projects.
+
+The goal of this project is to build a proof of concept, integrating CBOR for our client-go, as well as enabling SIG-scale testing, paving the way for adoption once the feature graduates in Kubernetes. 
 
 **Expected outcomes** <br />
+The main goal of this project is to create a proof of concept, integrating CBOR into Kubevirt in a way that can be used to run our scalability jobs. This integration will need to be guarded as the feature is not widely available, and should include a comparison of CBOR and json, visual aids and a presentation for the community about the work and findings.
+
+For the future, we expect guidance for enabling the feature as well summarizing the benefits from this adoption. 
 
 **Project requirements** <br />
+Project size: 350 hours <br />
+Difficulty: Medium <br />
+Required skills: Golang <br />
+Desirable skills: Kubernetes <br />
+Mentor: Ľuboslav Pivarč lpivarc@redhat.com, Co-mentor: Pending
 
-
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
 ### Custom project proposals
 
-You can submit your own project idea by emailing the [kubevirt-dev Google Group](https://groups.google.com/forum/#!forum/kubevirt-dev) and CC'ing Andrew Burden <aburden@redhat.com>.
+You can submit your own project idea by emailing the [kubevirt-dev Google Group](https://groups.google.com/forum/#!forum/kubevirt-dev) and CC'ing Andrew Burden <aburden@redhat.com> and Petr Horáček <phoracek@redhat.com>.
 
 If a mentor from the KubeVirt community supports the proposed project idea, we can add it to the KubeVirt project ideas list.
 
