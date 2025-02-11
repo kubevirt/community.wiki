@@ -38,7 +38,7 @@ The project goal is to propose and develop a solution based on the current appro
 Project size: 350 hours <br />
 Difficult: Hard <br />
 Required skills: Kubernetes knowledge and GoLang programming skills <br />
-Mentors: Alice Frosi: <afrosi@redhat.com>, German Maglione: <gmaglion@redhat.com>
+Mentors: Alice Frosi: <afrosi@redhat.com>, German Maglione: <gmaglion@redhat.com>, Javier Cano Cano <jcanocan@redhat.com>
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/384) for more information on the project, how to get started, and to ask questions.**
 
