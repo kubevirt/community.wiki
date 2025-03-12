@@ -8,7 +8,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | [Container Days](https://www.containerdays.io/containerdays-conference-2025/) | Hamburg, Germany<br>September 9-11 | [March 31](https://www.containerdays.io/containerdays-conference-2025/call-for-papers/) | May |
 
 There's also plenty of events of all sizes listed on the following pages:
-* [List of open KCDs](https://sessionize.com/2024-kcd-open-call-for-proposals/)
+* [List of open KCDs](https://www.cncf.io/kcds/)
 * [List of open DevOpsDays](https://devopsdays.org/speaking)
 * [Linux Foundation Events](https://events.linuxfoundation.org/)
 * [Cloud Native Computing Foundation Community](https://community.cncf.io/)
