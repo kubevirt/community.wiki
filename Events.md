@@ -6,6 +6,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | ---------- | -------------- | ---------------------------- | --------------------- |
 | [KubeCon + CloudNativeCon<br>India 2025](https://events.linuxfoundation.org/kubecon-cloudnativecon-india/) | Hyderabad, India<br>Aug 6-7 | [March 23](https://events.linuxfoundation.org/kubecon-cloudnativecon-india/program/cfp/#submit-your-talk) | May 7 |
 | [Container Days](https://www.containerdays.io/containerdays-conference-2025/) | Hamburg, Germany<br>September 9-11 | [March 31](https://www.containerdays.io/containerdays-conference-2025/call-for-papers/) | May |
+| [Open Source Summit Europe](https://events.linuxfoundation.org/open-source-summit-europe/about/about-oss/) | Amsterdam, Netherlands<br>August 25-27 | [April 14](https://events.linuxfoundation.org/open-source-summit-europe/program/cfp/#overview) | 30 May |
 
 There's also plenty of events of all sizes listed on the following pages:
 * [List of open KCDs](https://www.cncf.io/kcds/)
