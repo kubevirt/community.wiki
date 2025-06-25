@@ -1,0 +1,1 @@
+KubeVirt v1.7 unconference: Jul 8 1300-1600 UTC  | [Calendar](https://calendar.google.com/calendar/u/0/embed?src=kubevirt@cncf.io&dates=20250706/20250712&mode=week)  | [Splash page](https://unconference.kubevirt.io/dqAF5ph1RzGufzAS7SAnIg)
