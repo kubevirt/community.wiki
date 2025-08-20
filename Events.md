@@ -4,7 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeCon + CloudNativeCon NA 2025](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/)| Atlanta, United States<br>November 10-13 | * Co-located events [June 30](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/co-located-events/cfp-colocated-events/)<br>* Maintainer Summit [July 20](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/features-add-ons/maintainer-summit/#call-for-proposals)  | * August 12<br>* August 26 |
+
 
 There's also plenty of events of all sizes listed on the following pages:
 * [List of open KCDs](https://www.cncf.io/kcds/)
@@ -17,4 +17,6 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
+| [KubeVirt Summit](https://community.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-kubevirt-summit-2025/) | October 16 | [Schedule yet to be posted but there will be heaps!](https://community.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-kubevirt-summit-2025/) | Virtual |
+| [KubeCon & CloudNativeCon<br>NA 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Atlanta, Georgia<br>November 10-13 | * [QEMU in the Fast Lane: Accelerating KubeVirt Networking With eBPF](https://sched.co/27FXg0)<br>* [Untangling CSI: Powering Persistent Storage for KubeVirt](https://sched.co/27FXm)<br>* [The Future of Virtualization in Kubernetes: What's Next for KubeVirt](https://sched.co/27Nlm)<br>* [High-Performance AI Workloads in KubeVirt VMs With NVIDIA GPUs: Challenges and Real-World Solutions](https://sched.co/27Fd3)<br>* [Deep Dive: Handling Kubernetes Memory Pressure & Achieving Workload Stability With NodeSwap](https://sched.co/27FfE)<br> * Project booth in the Pavilion Hall (afternoons) | In-Person |
 
