@@ -4,7 +4,6 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeCon + CloudNativeCon EU 26](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/) | Amsterdam, NL<br>March 23-26 | [October 12](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/) | December 8 |
 | [FOSDEM 2026](https://fosdem.org/2026/) | Brussels, Belgium<br>January 31-February 1 | TBA | TBA | 
 
 There's also plenty of events of all sizes listed on the following pages:
