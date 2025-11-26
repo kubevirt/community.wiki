@@ -17,5 +17,5 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [KubeCon & CloudNativeCon<br>NA 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Atlanta, Georgia<br>November 10-13 | * [QEMU in the Fast Lane: Accelerating KubeVirt Networking With eBPF](https://sched.co/27FXg)<br>* [Untangling CSI: Powering Persistent Storage for KubeVirt](https://sched.co/27FXm)<br>* [The Future of Virtualization in Kubernetes: What's Next for KubeVirt](https://sched.co/27Nlm)<br>* [High-Performance AI Workloads in KubeVirt VMs With NVIDIA GPUs: Challenges and Real-World Solutions](https://sched.co/27Fd3)<br>* [Deep Dive: Handling Kubernetes Memory Pressure & Achieving Workload Stability With NodeSwap](https://sched.co/27FfE)<br> * [Project booth in the Pavilion Hall (1B, afternoons)](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/features-add-ons/project-engagement/#project-pavilion) | In-Person |
+
 
