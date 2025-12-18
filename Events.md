@@ -4,7 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [FOSDEM 2026](https://fosdem.org/2026/) | Brussels, Belgium<br>January 31-February 1 | [Virt and Cloud Infra devroom](https://groups.google.com/g/kubevirt-dev/c/7LrUMPXc_Zo):<br> 5 December | 15 December | 
+| [KubeVirt Summit<br>Live@KubeCon EU 26](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/features-add-ons/cloud-native-theater/#kubevirt-summit) | Amsterdam, Netherlands<br>March 26 | [January 6](https://docs.google.com/forms/d/e/1FAIpQLSf0pIKpbDeJY3l8Xj13HEXXayzymbPHtjIWAeEFUCtAm4Wgaw/viewform) | 12 January | 
 
 There's also plenty of events of all sizes listed on the following pages:
 * [List of open KCDs](https://www.cncf.io/kcds/)
