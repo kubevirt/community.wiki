@@ -4,7 +4,6 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeVirt Summit<br>Live@KubeCon EU 26](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/features-add-ons/cloud-native-theater/#kubevirt-summit) | Amsterdam, Netherlands<br>March 26 | [January 6](https://docs.google.com/forms/d/e/1FAIpQLSf0pIKpbDeJY3l8Xj13HEXXayzymbPHtjIWAeEFUCtAm4Wgaw/viewform) | 12 January | 
 
 There's also plenty of events of all sizes listed on the following pages:
 * [List of open KCDs](https://www.cncf.io/kcds/)
@@ -17,5 +16,8 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
+| FOSDEM 26 | Brussels, Belgium<br>Jan 30 - Feb 1 | [Virt and Cloud Infra devroom](https://fosdem.org/2026/schedule/track/virtualization-and-cloud-infrastructure/):<br>* [Weaving the Fabric: EVPN overlays for multi-cluster KubeVirt deployments](https://fosdem.org/2026/schedule/event/3BXRZM-evpn-overlays-for-multi-cluster-kubevirt/)<br>* [Mobility of Virtual Machines in Kubernetes clusters: Cross-Cluster Live Migration and Storage Live Migration](https://fosdem.org/2026/schedule/event/H39DWZ-mobility_of_virtual_machines_in_kubernetes_clusters_cross-cluster_live_migration/)<br>* [Go BGP or go home: simplifying KubeVirt VM's ingress with your favorite routing protocol](https://fosdem.org/2026/schedule/event/DB8BTE-go-bgp-or-go-home/)<br>* [VDI on KubeVirt](https://fosdem.org/2026/schedule/event/CFCCDQ-vdi-and-kubevirt/) | In-person |
+| KubeCon+CloudNativeCon | Amsterdam, The Netherlands<br> March 23-26 | TBA | In-person |
+|KubeVirt Summit Live @ KubeCon | Amsterdam, The Netherlands<br> March 26 |  TBA | In-person | 
 
 
