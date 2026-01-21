@@ -4,6 +4,10 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
+| [KubeCon+CloudNativeCon<br>India 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-india/) | Mumbai, India<br>18-19 June | [1 February](https://events.linuxfoundation.org/kubecon-cloudnativecon-india/program/cfp/#submit-your-talk) | 9 March |
+| [KubeCon+CloudNativeCon<br>Japan 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/) | Yokohama, Japan<br>29-30 July | [29 March](https://sessionize.com/kubecon-cloudnativecon-japan-2026/) | 11 May |
+| [KubeCon+CloudNativeCon<br>China 2026](https://www.lfasiallc.com/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/) | Shanghai, China<br>8-9 September | TBA | TBA |
+
 
 There's also plenty of events of all sizes listed on the following pages:
 * [List of open KCDs](https://www.cncf.io/kcds/)
