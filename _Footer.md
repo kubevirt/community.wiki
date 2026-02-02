@@ -1,1 +1,1 @@
-KubeVirt Summit: Oct 16 1200-1600 UTC  | [Calendar](https://calendar.google.com/calendar/u/0/embed?src=kubevirt@cncf.io&dates=20251012/20251018&mode=week)  | [Schedule + registration](https://community.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-kubevirt-summit-2025/)
+KubeVirt Summit Live!KubeCon EU: Mar 26 11:00-1330 CET | [Schedule](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/features-add-ons/cloud-native-theater/#kubevirt-summit)
