@@ -1,1 +1,1 @@
-KubeVirt Summit Live!KubeCon EU: Mar 26 11:00-1330 CET | [Schedule](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/features-add-ons/cloud-native-theater/#kubevirt-summit)
+KubeVirt Summit Live! @KubeCon EU: Mar 26 11:00-1330 CET | [Schedule](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/features-add-ons/cloud-native-theater/#kubevirt-summit)
