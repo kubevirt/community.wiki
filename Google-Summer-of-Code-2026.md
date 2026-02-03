@@ -96,6 +96,11 @@ You can submit your own project idea by emailing the [kubevirt-dev Google Group]
 
 If a mentor from the KubeVirt community supports the proposed project idea, we can add it to the KubeVirt project ideas list.
 
+## Our stance on using AI for submissions
+Before submitting, please read and understand the [KubeVirt AI Contribution Policy](https://github.com/kubevirt/community/blob/main/ai-contribution-policy.md). 
+
+AI assistance is becoming part of our ecosystem and we understand how it can be used for helping improve written submissions and assist in project work, however we have a strong requirement for the human to always be involved and in control. If your submission is thought to be completely AI-generated, it will not be considered. We run interviews with all promising candidates, and if selected you will have regular meetings with your mentors throughout the program. 
+
 ## How and where to find help
 First, try to check [KubeVirt documentation](https://github.com/kubevirt/kubevirt/tree/main/docs), we cover many topics and you might already find some of the answers. If there is something unclear, feel free to open an issue and a PR. This is already a great start to getting in touch with the process. <br />
 For questions related to KubeVirt and not strictly to the GSoc program, try to use the [#kubevirt-dev Slack channel](https://kubernetes.slack.com/archives/C0163DT0R8X) in the [Kubernetes workspace](https://slack.kubernetes.io/) and [GitHub issues](https://github.com/kubevirt/kubevirt/issues) as much as possible. Your question can be useful for other people, and the mentors might have a limited amount of time. It is also important to interact with the community as much as possible. <br />
@@ -118,4 +123,4 @@ It is not necessary to provide an introduction to Kubernetes or KubeVirt; instea
 
 Mentors may find it helpful to have a schematic drawing of the flows and examples to better grasp the solution. They will select a couple of good proposals at the end of the selection period and this will be followed by an interview with the candidate.
 
-The proposal can have a free form or you can get inspired by the [KubeVirt design proposals](https://github.com/kubevirt/community/tree/main/design-proposals) and [template](https://github.com/kubevirt/community/blob/main/design-proposals/proposal-template.md). However, it should contain a draft schedule of the project phases with some planned extra time to overcome eventual difficulties.
+The proposal can have a free form or you can get inspired by the [KubeVirt design proposals](https://github.com/kubevirt/enhancements/tree/main/veps) and [template](https://github.com/kubevirt/enhancements/blob/main/veps/NNNN-vep-template/vep.md). However, it should contain a draft schedule of the project phases with some planned extra time to overcome eventual difficulties.
