@@ -21,32 +21,48 @@ See the [Google Summer of Code timeline](https://developers.google.com/open-sour
 
 KubeVirt is proposing the following project ideas as starting points for GSoC contributors to develop their own project applications.
 
-### 1. 
+### 1. Title: Early Enablement of CBOR
 **GitHub issue**: https://github.com/kubevirt/community/issues/
 
 **Description** <br />
+Kubernetes 1.32 introduced Alpha support of CBOR (Concise Binary Object Representation) for CRDs, promising a more compact format and further aiding scalability of Kubernetes and related projects.
 
+KubeVirt aAs a project based on Kubernetes, KubeVirt can leverage this new format to possibly harvest some performance gains. The goal of this project is to build a proof of concept, integrating CBOR for our client-go, as well as enabling testing for our Scale and Performance Special Interest Group (SIG-scale) testing, paving the way for adoption once the feature graduates in Kubernetes.  
+  
+A successful candidate will work with the SIG-scaleSpecial Interest Group in order to adapt the new format and implement an evaluation framework to determine possible gains.  
 
-**Expected outcomes** <br />
+**Goal** <br />
+The main goal of this project is to create a VEP (design proposal in kubevirt/enhancements repository), integrate CBOR into Kubevirt and ensure that all functionality is preserved.  
+To validate the usefulness of the PoC you will need to provide benchmark data and summarization if the performance gain is significant for the adoption. 
+
+**Impact** <br />
+This project enables KubeVirt to evaluate the potential performance benefits of the new CBOR format introduced in Kubernetes 1.32. By implementing a proof of concept and a benchmarking framework, you will provide the necessary data to determine if this change improves our scalability. The process of writing a VEP and integrating these changes offers practical experience with Kubernetes API internals and the governance of a large open source project.
 
 
 **Project requirements** <br />
-Project size:  <br />
-Difficult:  <br />
-Required skills: Kubernetes knowledge and GoLang programming skills <br />
-Mentors: 
+Project size: Medium – Large <br />
+Difficult: TBA <br />
+Required skills: GoLang <br />
+Desired skills: Testing, Kubernetes  <br />
+Mentors: <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>, <Luboslav Pivarc lpivarc@redhat.com>
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
 
-### 2. 
+### 2. Adapting [k8s.io/apiserver](http://k8s.io/apiserver) in KubeVirt
 **GitHub issue**: https://github.com/kubevirt/community/issues/
 
 **Description** <br />
+In the Kubernetes world it is common practice to use the [k8s.io/apiserver](http://k8s.io/apiserver) library to build secure and maintainable API servers. However, KubeVirt is historically using its own API server implementation which resulted in additional effort maintaining it, especially when addressing security issues or adopting new versions and features.
 
+  
+The goal for this project is to create a proof of concept that shows how KubeVirt’s API could be migrated to the [k8s.io/apiserver](http://k8s.io/apiserver) library. 
 
-**Expected outcomes** <br />
+**Goal** <br />
+The main objective is to write a comprehensive VEP (design proposal in kubevirt/enhancements repository), accompanied by a Proof of concept. The design and implementation needs to cover all needs of KubeVirt’s API, such as streaming, webhooks, etc.
 
+**Impact** <br />
+This project explores a path to modernize KubeVirt’s API layer by adopting the standard k8s.io/apiserver library. By proving feasibility through a PoC and a design proposal (VEP), you will ensure KubeVirt adheres to upstream security standards and reduce the burden of maintaining a custom API implementation. You will gain deep experience with the core libraries used to build Kubernetes, learning how to handle complex requirements like streaming and webhooks in a cloud native environment.
 
 **Project requirements** <br />
 Project size: 350 hours <br />
@@ -56,14 +72,19 @@ Mentors:
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
-### 3. 
+### 3. Component base testing framework
 **GitHub issue**: https://github.com/kubevirt/community/issues/
 
 **Description** <br />
+Today, KubeVirt contains a comprehensive unit and e2e/functional testing suites and frameworks. While unit tests provide a good guarantee of functioning small, well scoped logic, the e2e suite ensures users flows are covered and not regressing with new changes. 
 
+The component testing framework should bridge these 2 types of tests and bring the best of both. By testing each component in isolation (only with direct dependencies) we want to bring fast, easy to write and not so resource intensive tests as unit tests but provide higher guarantees similar to e2e tests where larger scope of logic is tested (the component).
 
-**Expected outcomes** <br />
+**Goal** <br />
+The goal for this project is to write a re-usable framework for component testing and implement a small test suite for one component. As part of the outcome the contributor should socialize this new framework with the community and provide necessary guidelines and documentation in order for community members to increase the usage and coverage. 
 
+**Impact** <br />
+This framework optimizes the KubeVirt testing pyramid by bridging the gap between unit and E2E suites. It reduces CI resource consumption and flakiness by validating complex logic in isolation, providing a faster feedback loop for developers. For the contributor, this presents an architectural challenge of designing a scalable testing infrastructure and driving community consensus on a new standard, rather than simply writing test cases.
 
 **Project requirements** <br />
 Project size: 350 hours <br />
@@ -74,11 +95,65 @@ Mentor: Ľuboslav Pivarč <lpivarc@redhat.com>,
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
-
 ### 4. 
 **GitHub issue**: https://github.com/kubevirt/community/issues/
 
 **Description** <br />
+Today, KubeVirt developers need to write all validation logic by hand, making it harder to reuse common rules and hard to review the API, as validation is part of API compatibility. In recent years KubeVirt also integrated multiple architectures to the codebase, effectively multiplying these validations and today it’s integrating a multi-hypervisor support, which will further multiply the versions of validations.  
+  
+To alleviate the cost of adding new validations, architectures and hypervisors, the goal of this project is to explore the adoption of declarative validations in KubeVirt. The validation needs to support writing distinguish validations per architecture x hypervisors.   
+
+**Goal** <br />
+The goal of the project is to build a path forward for adopting the declarative validation and implementing at least one hypervisor, architecture combination in order to showcase feasibility of the solution. As these changes are significantly large for the project a comprehensive VEP (design proposal in kubevirt/enhancements repository) should be included in outcomes.
+
+**Impact** <br />
+Adopting declarative validation modernizes KubeVirt's API strategy, replacing manual checks with scalable rules to handle the soon expanding matrix of architectures and hypervisors. This reduces maintenance burden and simplifies API reviews. For the contributor, the project offers practical experience with current Kubernetes API standards and the opportunity to author and drive a major design proposal (VEP) for a complex distributed system.
+
+
+**Project requirements** <br />
+Project size: 350 hours <br />
+Difficulty: Medium <br />
+Required skills: Golang <br />
+Desirable skills: Kubernetes <br />
+Mentor: Ľuboslav Pivarč lpivarc@redhat.com, <br/>
+
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
+
+### 5. Build System Evaluation
+**GitHub issue**: https://github.com/kubevirt/community/issues/
+
+**Description** <br />
+Today, KubeVirt relies on [Bazel](https://bazel.build/about/intro) to manage its complex, polyglot build requirements. While Bazel provided essential hermeticity, reproducibility and cross-language support during a period of relative immaturity in Go and Docker tooling, the ecosystem has since shifted. Currently, Bazel serves as a complex layer that few contributors can comfortably navigate, creating friction.
+
+
+**Goal** <br />
+The goal of the project is to resolve the "Bazel vs. Native" debate through a rigorous technical evaluation. The evaluation will consist of determining whether the current "Bazel-heavy" infrastructure still serves the project's goals of contributor accessibility and maintenance efficiency.
+
+The outcomes will include a comprehensive audit of Bazel and its use in KubeVirt, a VEP (design proposal in kubevirt/enhancements repository) that will determine the project's future build direction, and finally, a POC according to the results of the VEP in the form of either an alternative Bazel replacement or a modernization of Bazel in the project.
+
+**Impact** <br />
+KubeVirt is at a critical scale where build-system friction directly slows down important patches and feature velocity. By addressing that issue, this project will lower the moat and allow more contributors access to a very important yet often neglected part of KubeVirt. For the contributor, this project offers the opportunity to author and drive a major VEP that spans multiple working groups in KubeVirt and essentially changes a fundamental part of it, as well as practical experience in designing and implementing a modern build system for a relatively complex codebase.
+
+
+**Project requirements** <br />
+Project size: 350 hours <br />
+Difficulty: Medium <br />
+Required skills: Golang <br />
+Desirable skills: Kubernetes <br />
+Mentor: Ľuboslav Pivarč lpivarc@redhat.com, 
+
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
+
+### 6. 
+**GitHub issue**: https://github.com/kubevirt/community/issues/
+
+**Description** <br />
+
+**Goal** <br />
+
+
+**Impact** <br />
+
 
 
 **Project requirements** <br />
