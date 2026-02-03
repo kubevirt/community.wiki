@@ -17,7 +17,7 @@ May 25 – Aug 24: The Summer of Code!
 
 See the [Google Summer of Code timeline](https://developers.google.com/open-source/gsoc/timeline) for more detailed timeline information.
 
-## Project Ideas (TBC)
+## Project Ideas
 
 KubeVirt is proposing the following project ideas as starting points for GSoC contributors to develop their own project applications.
 
@@ -65,9 +65,10 @@ The main objective is to write a comprehensive VEP (design proposal in kubevirt/
 This project explores a path to modernize KubeVirt’s API layer by adopting the standard k8s.io/apiserver library. By proving feasibility through a PoC and a design proposal (VEP), you will ensure KubeVirt adheres to upstream security standards and reduce the burden of maintaining a custom API implementation. You will gain deep experience with the core libraries used to build Kubernetes, learning how to handle complex requirements like streaming and webhooks in a cloud native environment.
 
 **Project requirements** <br />
-Project size: 350 hours <br />
-Difficult: Hard <br />
-Required skills: Kubernetes knowledge, GoLang programming skills,  <br />
+Project size: Large (350 hours) <br />
+Difficult: TBA <br />
+Required skills: GoLang <br />
+Desirable skills: Testing, Kubernetes <br />
 Mentors: <Ľuboslav Pivarč [lpivarc@redhat.com](mailto:lpivarc@redhat.com)>, <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
@@ -87,10 +88,10 @@ The goal for this project is to write a re-usable framework for component testin
 This framework optimizes the KubeVirt testing pyramid by bridging the gap between unit and E2E suites. It reduces CI resource consumption and flakiness by validating complex logic in isolation, providing a faster feedback loop for developers. For the contributor, this presents an architectural challenge of designing a scalable testing infrastructure and driving community consensus on a new standard, rather than simply writing test cases.
 
 **Project requirements** <br />
-Project size: 350 hours <br />
-Difficulty: Hard <br />
+Project size: Medium – Large <br />
+Difficulty: TBA <br />
 Required skills: Golang <br />
-Desirable skills: Kubernetes, GRPC, Unix <br />
+Desirable skills: Testing, Kubernetes <br />
 Mentor: <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>, <Ľuboslav Pivarč [lpivarc@redhat.com](mailto:lpivarc@redhat.com)> 
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
@@ -111,10 +112,10 @@ Adopting declarative validation modernizes KubeVirt's API strategy, replacing ma
 
 
 **Project requirements** <br />
-Project size: 350 hours <br />
-Difficulty: Medium <br />
+Project size: Medium – Large <br />
+Difficulty: TBA <br />
 Required skills: Golang <br />
-Desirable skills: Kubernetes <br />
+Desirable skills: Testing, Kubernetes <br />
 Mentor: <Ľuboslav Pivarč [lpivarc@redhat.com](mailto:lpivarc@redhat.com)>, <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
@@ -136,10 +137,10 @@ KubeVirt is at a critical scale where build-system friction directly slows down 
 
 
 **Project requirements** <br />
-Project size: 350 hours <br />
-Difficulty: Medium <br />
-Required skills: Golang <br />
-Desirable skills: Kubernetes <br />
+Project size: Large (350 hours) <br />
+Difficulty: TBA <br />
+Required skills: Golang, Bash <br />
+Desirable skills: Build systems, Kubernetes <br />
 Mentor: <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>, <Adi Aloni [aaloni@redhat.com](mailto:aaloni@redhat.com)>
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
@@ -159,8 +160,8 @@ Mentor: <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com
 **Project requirements** <br />
 Project size: 350 hours <br />
 Difficulty: Medium <br />
-Required skills: Golang <br />
-Desirable skills: Kubernetes <br />
+Required skills: Golang, Bash <br />
+Desirable skills: Build systems, Kubernetes <br />
 Mentor: Ľuboslav Pivarč lpivarc@redhat.com, 
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.** -->
