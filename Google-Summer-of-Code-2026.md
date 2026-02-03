@@ -95,7 +95,7 @@ Mentor: Ľuboslav Pivarč <lpivarc@redhat.com>,
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
-### 4. 
+### 4. Declarative validation
 **GitHub issue**: https://github.com/kubevirt/community/issues/
 
 **Description** <br />
