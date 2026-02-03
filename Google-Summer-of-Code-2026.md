@@ -99,7 +99,17 @@ If a mentor from the KubeVirt community supports the proposed project idea, we c
 ## Our stance on using AI for submissions
 Before submitting, please read and understand the [KubeVirt AI Contribution Policy](https://github.com/kubevirt/community/blob/main/ai-contribution-policy.md). 
 
-AI assistance is becoming part of our ecosystem and we understand how it can be used for helping improve written submissions and assist in project work, however we have a strong requirement for the human to always be involved and in control. If your submission is thought to be completely AI-generated, it will not be considered. We run interviews with all promising candidates, and if selected you will have regular meetings with your mentors throughout the program. 
+AI assistance is becoming part of our ecosystem and we understand how it can be used for helping improve written submissions and assist in project work, however we have a strong requirement for the human to always be involved and in control. As the author, you need to completely understand and be able to verify the code you are submitting for review. If your project application is thought to be completely AI-generated, it will not be considered. 
+
+We run interviews with all promising candidates during the application process, and if selected you will have regular meetings with your mentors throughout the program.
+
+## Prerequisites
+* You have read and understood [our stance on the use of AI](https://github.com/kubevirt/community/wiki/Google-Summer-of-Code-2026/_edit#our-stance-on-using-ai-for-submissions) in this program. 
+* Join our [kubevirt-dev](https://kubernetes.slack.com/messages/kubevirt-dev) slack channel and introduce yourself
+* Have submitted 3 or more PRs in our org; at least 2 of which have been approved. These can be bug fixes and/or docs patches.
+* You have access to x86/amd64 architecture in order to run test clusters for verification. Note that it is possible to run these tests on Mac devices however we will not be able to assist in setup or troubleshooting.
+* (Suggested) Send a draft proposal and seek feedback from one of the attached mentors.
+* (Suggested) Join the weekly [KubeVirt Community Call](https://calendar.google.com/calendar/u/0/embed?src=kubevirt@cncf.io) and introduce yourself. 
 
 ## How and where to find help
 First, try to check [KubeVirt documentation](https://github.com/kubevirt/kubevirt/tree/main/docs), we cover many topics and you might already find some of the answers. If there is something unclear, feel free to open an issue and a PR. This is already a great start to getting in touch with the process. <br />
