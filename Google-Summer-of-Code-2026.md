@@ -22,7 +22,7 @@ See the [Google Summer of Code timeline](https://developers.google.com/open-sour
 KubeVirt is proposing the following project ideas as starting points for GSoC contributors to develop their own project applications.
 
 ### 1. Title: Early Enablement of CBOR
-**GitHub issue**: https://github.com/kubevirt/community/issues/
+<!-- **GitHub issue**: https://github.com/kubevirt/community/issues/ -->
 
 **Description** <br />
 Kubernetes 1.32 introduced Alpha support of CBOR (Concise Binary Object Representation) for CRDs, promising a more compact format and further aiding scalability of Kubernetes and related projects.
@@ -44,13 +44,13 @@ Project size: Medium – Large <br />
 Difficult: TBA <br />
 Required skills: GoLang <br />
 Desired skills: Testing, Kubernetes  <br />
-Mentors: <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>, <Luboslav Pivarc lpivarc@redhat.com>
+Mentors: <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>, <Ľuboslav Pivarč [lpivarc@redhat.com](mailto:lpivarc@redhat.com)>, <Victor Toso [victortoso@redhat.com](mailto:victortoso@redhat.com)>
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
 
 ### 2. Adapting [k8s.io/apiserver](http://k8s.io/apiserver) in KubeVirt
-**GitHub issue**: https://github.com/kubevirt/community/issues/
+<!-- **GitHub issue**: https://github.com/kubevirt/community/issues/ -->
 
 **Description** <br />
 In the Kubernetes world it is common practice to use the [k8s.io/apiserver](http://k8s.io/apiserver) library to build secure and maintainable API servers. However, KubeVirt is historically using its own API server implementation which resulted in additional effort maintaining it, especially when addressing security issues or adopting new versions and features.
@@ -68,12 +68,12 @@ This project explores a path to modernize KubeVirt’s API layer by adopting the
 Project size: 350 hours <br />
 Difficult: Hard <br />
 Required skills: Kubernetes knowledge, GoLang programming skills,  <br />
-Mentors: 
+Mentors: <Ľuboslav Pivarč [lpivarc@redhat.com](mailto:lpivarc@redhat.com)>, <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
 ### 3. Component base testing framework
-**GitHub issue**: https://github.com/kubevirt/community/issues/
+<!-- **GitHub issue**: https://github.com/kubevirt/community/issues/ -->
 
 **Description** <br />
 Today, KubeVirt contains a comprehensive unit and e2e/functional testing suites and frameworks. While unit tests provide a good guarantee of functioning small, well scoped logic, the e2e suite ensures users flows are covered and not regressing with new changes. 
@@ -91,12 +91,12 @@ Project size: 350 hours <br />
 Difficulty: Hard <br />
 Required skills: Golang <br />
 Desirable skills: Kubernetes, GRPC, Unix <br />
-Mentor: Ľuboslav Pivarč <lpivarc@redhat.com>, 
+Mentor: <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>, <Ľuboslav Pivarč [lpivarc@redhat.com](mailto:lpivarc@redhat.com)> 
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
 ### 4. Declarative validation
-**GitHub issue**: https://github.com/kubevirt/community/issues/
+<!-- **GitHub issue**: https://github.com/kubevirt/community/issues/ -->
 
 **Description** <br />
 Today, KubeVirt developers need to write all validation logic by hand, making it harder to reuse common rules and hard to review the API, as validation is part of API compatibility. In recent years KubeVirt also integrated multiple architectures to the codebase, effectively multiplying these validations and today it’s integrating a multi-hypervisor support, which will further multiply the versions of validations.  
@@ -115,12 +115,12 @@ Project size: 350 hours <br />
 Difficulty: Medium <br />
 Required skills: Golang <br />
 Desirable skills: Kubernetes <br />
-Mentor: Ľuboslav Pivarč lpivarc@redhat.com, <br/>
+Mentor: <Ľuboslav Pivarč [lpivarc@redhat.com](mailto:lpivarc@redhat.com)>, <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
 ### 5. Build System Evaluation
-**GitHub issue**: https://github.com/kubevirt/community/issues/
+<!-- **GitHub issue**: https://github.com/kubevirt/community/issues/ -->
 
 **Description** <br />
 Today, KubeVirt relies on [Bazel](https://bazel.build/about/intro) to manage its complex, polyglot build requirements. While Bazel provided essential hermeticity, reproducibility and cross-language support during a period of relative immaturity in Go and Docker tooling, the ecosystem has since shifted. Currently, Bazel serves as a complex layer that few contributors can comfortably navigate, creating friction.
@@ -140,11 +140,11 @@ Project size: 350 hours <br />
 Difficulty: Medium <br />
 Required skills: Golang <br />
 Desirable skills: Kubernetes <br />
-Mentor: Ľuboslav Pivarč lpivarc@redhat.com, 
+Mentor: <Felix Matouschek [fmatouschek@redhat.com](mailto:fmatouschek@redhat.com)>, <Adi Aloni [aaloni@redhat.com](mailto:aaloni@redhat.com)>
 
 **See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
 
-### 6. 
+<!--  ### 6. 
 **GitHub issue**: https://github.com/kubevirt/community/issues/
 
 **Description** <br />
@@ -163,7 +163,7 @@ Required skills: Golang <br />
 Desirable skills: Kubernetes <br />
 Mentor: Ľuboslav Pivarč lpivarc@redhat.com, 
 
-**See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.**
+**See the [GitHub issue](https://github.com/kubevirt/community/issues/) for more information on the project, how to get started, and to ask questions.** -->
 
 ### Custom project proposals
 
@@ -174,7 +174,7 @@ If a mentor from the KubeVirt community supports the proposed project idea, we c
 ## Our stance on using AI for submissions
 Before submitting, please read and understand the [KubeVirt AI Contribution Policy](https://github.com/kubevirt/community/blob/main/ai-contribution-policy.md). 
 
-AI assistance is becoming part of our ecosystem and we understand how it can be used for helping improve written submissions and assist in project work, however we have a strong requirement for the human to always be involved and in control. As the author, you need to completely understand and be able to verify the code you are submitting for review. If your project application is thought to be completely AI-generated, it will not be considered. 
+AI assistance is becoming part of our ecosystem and we understand how it can be used for helping improve written submissions and assist in project work, however we have a strong requirement for the human to always be involved and in control. As the author, you need to completely understand and be able to verify the code you are submitting for review. If your project application is thought to be mostly AI-generated, it will likely not be considered. 
 
 We run interviews with all promising candidates during the application process, and if selected you will have regular meetings with your mentors throughout the program.
 
@@ -203,6 +203,8 @@ The preferred way is to create a google doc and share it with the mentors (slack
 
 ## What the proposal should contain
 The design and your strategy for solving the challenge should be concisely explained in the proposal. Which components you anticipate touching and an example of an API are good starting points. The updates or APIs are merely a draft of what the candidate hopes to expand and change rather than being final. The details and possible issues can be discussed during the project with the mentors that can help to refine the proposal.
+
+The submission should have adequate detail for the review team to consider the approach and be confident that the author has come to understand the community and the project itself, and that the author has an understanding of the work they will undertake. 
 
 It is not necessary to provide an introduction to Kubernetes or KubeVirt; instead, candidates should demonstrate their familiarity with KubeVirt by describing in detail how they intend to approach the task.
 
