@@ -4,7 +4,6 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeCon+CloudNativeCon<br>India 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-india/) | Mumbai, India<br>18-19 June | [1 February](https://events.linuxfoundation.org/kubecon-cloudnativecon-india/program/cfp/#submit-your-talk) | 9 March |
 | [KubeCon+CloudNativeCon<br>Japan 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/) | Yokohama, Japan<br>29-30 July | [29 March](https://sessionize.com/kubecon-cloudnativecon-japan-2026/) | 11 May |
 | [KubeCon+CloudNativeCon<br>China 2026](https://www.lfasiallc.com/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/) | Shanghai, China<br>8-9 September | TBA | TBA |
 
@@ -20,8 +19,7 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| FOSDEM 26 | Brussels, Belgium<br>Jan 30 - Feb 1 | [Virt and Cloud Infra devroom](https://fosdem.org/2026/schedule/track/virtualization-and-cloud-infrastructure/):<br>* [Weaving the Fabric: EVPN overlays for multi-cluster KubeVirt deployments](https://fosdem.org/2026/schedule/event/3BXRZM-evpn-overlays-for-multi-cluster-kubevirt/)<br>* [Mobility of Virtual Machines in Kubernetes clusters: Cross-Cluster Live Migration and Storage Live Migration](https://fosdem.org/2026/schedule/event/H39DWZ-mobility_of_virtual_machines_in_kubernetes_clusters_cross-cluster_live_migration/)<br>* [Go BGP or go home: simplifying KubeVirt VM's ingress with your favorite routing protocol](https://fosdem.org/2026/schedule/event/DB8BTE-go-bgp-or-go-home/)<br>* [VDI on KubeVirt](https://fosdem.org/2026/schedule/event/CFCCDQ-vdi-and-kubevirt/) | In-person |
-| KubeCon+CloudNativeCon | Amsterdam, The Netherlands<br> March 23-26 | TBA | In-person |
-|KubeVirt Summit Live @ KubeCon | Amsterdam, The Netherlands<br> March 26 |  TBA | In-person | 
+| KubeCon+CloudNativeCon | Amsterdam, The Netherlands<br> March 23-26 | [* KubeVirt's Evolution: Governance, Features, and Community Growth](https://sched.co/2EF4y)<br/>[* Cloud Native Theater 'Data on Kubernetes Day': KubeVirt Benchmarking at Scale: A Vendor-Neutral, End-to-End Testing Framework for Cloud-Native Virtualization](https://sched.co/2EG04)<br/>[* API is the New SSH: Forging a Zero-Trust VM Platform on Kubernetes](https://sched.co/2CVy5) | In-person |
+|KubeVirt Summit Live @ KubeCon | Amsterdam, The Netherlands<br> March 26 |  [* Opening Remarks and Community Update<br/>* Breaking the Performance Barrier: High-Performance AI Storage Virtualization with KubeVirt<br/>* KubeVirt on GB200: Virtualizing a Rack-Scale Supercomputer<br/>Achieving 10× Faster VM Migration to KubeVirt with Storage Offload in Forklift<br/>* Measuring KubeVirt Performance and Scale with KWOK<br/>* Bridging Islands: EVPN Overlays for Multi-Cluster KubeVirt](https://kccnceu2026.sched.com/?searchstring=KubeVirt+Summit) | In-person | 
 
 
