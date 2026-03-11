@@ -4,8 +4,6 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [Container Days Hamburg](https://www.containerdays.io/containerdays-hamburg-2026/) | Hamburg, Germany<br />September 2-4 | [February 28](https://sessionize.com/containerdays-hamburg-2026) | April & June |
-| [DevConf CZ](https://www.devconf.info/cz/) | Brno, Czechia<br />June 18-19 | [March 1](https://pretalx.devconf.info/devconf-cz-2026/cfp) | April 3 |
 | [KubeCon+CloudNativeCon<br>Japan 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/) | Yokohama, Japan<br>29-30 July | [29 March](https://sessionize.com/kubecon-cloudnativecon-japan-2026/) | 11 May |
 | [KubeCon+CloudNativeCon<br>China 2026](https://www.lfasiallc.com/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/) | Shanghai, China<br>8-9 September | TBA | TBA |
 
