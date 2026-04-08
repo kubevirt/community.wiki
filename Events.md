@@ -4,7 +4,8 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeCon+CloudNativeCon<br>China 2026](https://www.lfasiallc.com/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/) | Shanghai, China<br>8-9 September | TBA | TBA |
+| [KubeCon+CloudNativeCon<br>China 2026](https://www.lfasiallc.com/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/) | Shanghai, China<br>8-9 September | [3 May](https://www.lfopensource.cn/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/program/call-for-proposals-cfp/#submit-your-talk) | 17 June |
+| [Open Source Summit Europe](https://events.linuxfoundation.org/open-source-summit-europe/) | Prague, Czechia<br>7-9 October | TBA | TBA |
 
 
 There's also plenty of events of all sizes listed on the following pages:
@@ -18,7 +19,7 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [DevConf CZ 26](https://www.devconf.info/cz/) | Brno, Czechia<br>June 18-19 | KubeVirt + nmstate + OVN-Kubernetes booth | In-person |
+| [DevConf CZ 26](https://www.devconf.info/cz/) | Brno, Czechia<br>18-19 June | KubeVirt + nmstate + OVN-Kubernetes booth | In-person |
 
 
 
