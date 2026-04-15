@@ -6,7 +6,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 | ---------- | -------------- | ---------------------------- | --------------------- |
 | [KubeCon+CloudNativeCon<br>China 2026](https://www.lfasiallc.com/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/) | Shanghai, China<br>8-9 September | [3 May](https://www.lfopensource.cn/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/program/call-for-proposals-cfp/#submit-your-talk) | 17 June |
 | [Open Source Summit Europe](https://events.linuxfoundation.org/open-source-summit-europe/) | Prague, Czechia<br>7-9 October | TBA | TBA |
-| [KubeCon + CloudNativeCon NA 26](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Salt Lake City, United States<br>9-12 Novemeber | [31 May](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/cfp/) | 5 August |
+| [KubeCon + CloudNativeCon<br>NA 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/) | Salt Lake City, United States<br>9-12 Novemeber | [31 May](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/cfp/) | 5 August |
 | [KVM Forum](https://kvm-forum.qemu.org/) | Vancouver, Canada<br> 12-13 November | TBA | TBA |
 
 
