@@ -21,6 +21,7 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
+| [CloudLand 2026](https://www.cloudland.org/de/home/) | Heide Park, Germany<br>19-22 May  | [Modernes VM-Management: Native Templates und weitere Neuerungen in KubeVirt](https://meine.doag.org/events/cloudland/2026/agenda/#agendaId.7386) | In-person |
 | [DevConf CZ 26](https://www.devconf.info/cz/) | Brno, Czechia<br>18-19 June | KubeVirt + nmstate + OVN-Kubernetes booth | In-person |
 
 
