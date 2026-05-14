@@ -21,7 +21,7 @@ There's also plenty of events of all sizes listed on the following pages:
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
 | [CloudLand 2026](https://www.cloudland.org/de/home/) | Heide Park, Germany<br>19-22 May  | [Modernes VM-Management: Native Templates und weitere Neuerungen in KubeVirt](https://meine.doag.org/events/cloudland/2026/agenda/#agendaId.7386) | In-person |
-| [DevConf CZ 26](https://www.devconf.info/cz/) | Brno, Czechia<br>18-19 June | KubeVirt + nmstate + OVN-Kubernetes booth | In-person |
+| [DevConf CZ 26](https://www.devconf.info/cz/) | Brno, Czechia<br>18-19 June | * [The VEP Police: An AI Agent That Governs an Open-Source Project](https://www.devconf.info/cz/schedule/#session/8GLDTE/)<br>* [Mobility of Virtual Machines in Kubernetes clusters: Storage and Cross-Cluster Live Migration](https://www.devconf.info/cz/schedule/#session/PLLPTB/)<br>* [Zero copy migration from VMware to Kubernetes](https://www.devconf.info/cz/schedule/#session/HGZFUM/)<br>* [High Density VMs in OpenShift: The Journey to Native K8s Swap](https://www.devconf.info/cz/schedule/#session/SU3SCD/)<br>* [The Life of a GPU: From Wasted Resource to Shared Asset with KubeVirt and DRA](https://www.devconf.info/cz/schedule/#session/G78NSF/)<br>* [Running events, calendars, and keeping on top of CfPs for your community](https://www.devconf.info/cz/schedule/#session/LHEKCK/)<br>PLUS (!) the KubeVirt + nmstate + OVN-Kubernetes booth | In-person |
 
 
 
