@@ -20,7 +20,7 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [KubeCon + CloudNativeCon<br>Japan 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/) | Yokohama, Japan<br>29-30 July | [Beyond the DC Walls: Building a Nationwide GPU Fabric with KubeVirt and Wide-Area L2](https://kubecon-cloudnativecon-japan-2026.sessionize.com/session/1194272) | In-person |
+| [KubeCon + CloudNativeCon<br>Japan 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/) | Yokohama, Japan<br>29-30 July | * [Keynote: How CNCF Projects United Two Countries' Engineers to Solve AI's Power-and-Land Problem](https://kubecon-cloudnativecon-japan-2026.sessionize.com/session/1289569)<br>* [Beyond the DC Walls: Building a Nationwide GPU Fabric with KubeVirt and Wide-Area L2](https://kubecon-cloudnativecon-japan-2026.sessionize.com/session/1194272) | In-person |
 | KubeVirt Summit Live@KubeCon SLC | 12-15 November | Yes | In-Person |
 
 
