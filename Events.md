@@ -4,8 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeVirt Summit 2026](https://community2.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-kubevirt-summit-2026/) | Virtual<br>15 October | [22 July](https://sessionize.com/kubevirt-summit-2026/) | 3 August |
-| [KVM Forum](https://kvm-forum.qemu.org/) | Vancouver, Canada<br> 12-13 November | [31 July](https://kvm-forum.qemu.org/2026/cfp/) | 21 August |
+| [KubeVirt Summit Live@SLC](https://docs.google.com/forms/d/e/1FAIpQLSeoz3lzdE5uA0Mq2jwX4fbrClPrROK2LVo8dvz41euivM44uA/viewform) | KubeCon NA 2026<br>10-12 November | [12 August](https://docs.google.com/forms/d/e/1FAIpQLSeoz3lzdE5uA0Mq2jwX4fbrClPrROK2LVo8dvz41euivM44uA/viewform) | September |
 
 
 
@@ -20,7 +19,7 @@ There's also plenty of events of all sizes listed on the following pages:
 
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
-| [KubeCon + CloudNativeCon<br>Japan 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/) | Yokohama, Japan<br>29-30 July | * [Keynote: How CNCF Projects United Two Countries' Engineers to Solve AI's Power-and-Land Problem](https://kubecon-cloudnativecon-japan-2026.sessionize.com/session/1289569)<br>* [Beyond the DC Walls: Building a Nationwide GPU Fabric with KubeVirt and Wide-Area L2](https://kubecon-cloudnativecon-japan-2026.sessionize.com/session/1194272) | In-person |
+| [KubeVirt Summit](https://community2.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-kubevirt-summit-2026/) | 15 October | 100% | Virtual |
 | KubeVirt Summit Live@KubeCon SLC | 12-15 November | Yes | In-Person |
 
 
