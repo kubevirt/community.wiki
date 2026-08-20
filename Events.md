@@ -20,7 +20,7 @@ There's also plenty of events of all sizes listed on the following pages:
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
 | [KubeVirt Summit](https://community2.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-kubevirt-summit-2026/) | 15 October | 100% | Virtual |
-| KubeVirt Summit Live@KubeCon SLC | 12-15 November | Yes | In-Person |
+| KubeVirt Summit Live@KubeCon SLC | 10-12 November | Yes | In-Person |
 
 
 
