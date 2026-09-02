@@ -4,7 +4,6 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-| [KubeVirt Summit Live@SLC](https://docs.google.com/forms/d/e/1FAIpQLSeoz3lzdE5uA0Mq2jwX4fbrClPrROK2LVo8dvz41euivM44uA/viewform) | KubeCon NA 2026<br>10-12 November | [12 August](https://docs.google.com/forms/d/e/1FAIpQLSeoz3lzdE5uA0Mq2jwX4fbrClPrROK2LVo8dvz41euivM44uA/viewform) | September |
 
 
 
@@ -20,7 +19,9 @@ There's also plenty of events of all sizes listed on the following pages:
 | Conference | Where and When | KubeVirt-related Sessions | Virtual or In-Person |
 | ---------- | -------------- | ------------------------- | -------------------- |
 | [KubeVirt Summit](https://community2.cncf.io/events/details/cncf-virtual-project-events-hosted-by-cncf-presents-kubevirt-summit-2026/) | 15 October | 100% | Virtual |
-| KubeVirt Summit Live@KubeCon SLC | 10-12 November | Yes | In-Person |
+| Maintainer Summit | Salt Lake City, United States<br> 8 Nov | [KubeVirt project meeting](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/features-add-ons/maintainer-summit/?id=1318426#schedule) | In-Person |
+| KubeCon+CloudNativeCon<br>North America 2026 | Salt Lake City, United States<br> 10-12 Nov | * Nov 10 • 5:30 pm-6:00 pm [KubeVirt's Architectural Leap: Pluggability, AI Hardware, and Maturing Governance](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?id=1289648)<br>* Nov 11 • 1:20 pm-2:20 pm [Beyond QEMU/KVM: Re-Architecting KubeVirt for Heterogeneous Virtualization Backends](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?id=1239786)<br>+ KubeVirt booth in the project pavilion (pm only) | In-Person |
+| [KubeVirt Summit Live@SLC](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/features-add-ons/cloud-native-theater/#kubevirt-summit) | 11 November | Yes | In-Person |
 
 
 
