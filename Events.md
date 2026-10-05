@@ -4,7 +4,7 @@ Welcome to the KubeVirt Community Events page. Here you will find upcoming confe
 
 | Conference | Where and When | Presentation Submissions Due | Schedule Announcement |
 | ---------- | -------------- | ---------------------------- | --------------------- |
-
+| [KubeCon+CloudNativeCon<br>Europe 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/) | Barcelona, Spain<br>15-18 March | [11 October](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/) | December 9 |
 
 
 There's also plenty of events of all sizes listed on the following pages:
