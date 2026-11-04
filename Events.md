@@ -21,6 +21,7 @@ There's also plenty of events of all sizes listed on the following pages:
 | Maintainer Summit | Salt Lake City, United States<br> 8 Nov | Nov 8 • 4:00 pm-4:35 pm<br>[KubeVirt project meeting](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/features-add-ons/maintainer-summit/?id=1318426#schedule) | In-Person |
 | KubeCon+CloudNativeCon<br>North America 2026 | Salt Lake City, United States<br> 10-12 Nov | * Nov 10 • 5:30 pm-6:00 pm<br>[KubeVirt's Architectural Leap: Pluggability, AI Hardware, and Maturing Governance](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?id=1289648)<br>* Nov 11 • 1:20 pm-2:20 pm<br>[Beyond QEMU/KVM: Re-Architecting KubeVirt for Heterogeneous Virtualization Backends](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?id=1239786)<br>+ KubeVirt booth in the project pavilion (pm only) | In-Person |
 | [KubeVirt Summit Live@SLC](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/features-add-ons/cloud-native-theater/#kubevirt-summit) | 11 November | [Schedule](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america/program/schedule/?all-sessions=cloud-native-theater&search=kubevirt+summit) | In-Person |
+| [KVM Forum](https://pretalx.com/kvm-forum-2026/schedule/) | Vancouver, Canada<br>13 Nov | [Optimized Switchover Timing for Live Migration of Memory-Intensive Workloads](https://pretalx.com/kvm-forum-2026/talk/J7SQCV/) | In-Person |
 
 
 
